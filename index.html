@@ -1041,7 +1041,8 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-inv-rows { display: flex; flex-direction: column; gap: .35rem; margin-top: .65rem; }
 .wc-inv-rows > div { display: flex; justify-content: space-between; gap: .5rem; font-size: 12px; font-weight: 800; color: #475569; }
 .wc-inv-rows b { color: #0E2742; font-weight: 900; } .wc-inv-rows b.f { color: #1F6B6B; }
-.wc-inv-rois { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; margin-top: .65rem; }
+.wc-inv-rois { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .4rem; margin-top: .65rem; }
+.wc-inv-rois > div.irr { background: #EEF3F9; } .wc-inv-rois .irr b { color: #1F4F7A; }
 .wc-inv-rois > div { background: #F0F9F8; border-radius: .8rem; padding: .45rem .6rem; }
 .wc-inv-rois > div.yr { background: #FBF6EA; }
 .wc-inv-rois small { display: block; font-size: 10.5px; font-weight: 900; color: #475569; }
@@ -1104,7 +1105,8 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-inv-dt .pill { display: inline-block; border-radius: 999px; padding: .3rem .85rem; font-size: 13px; font-weight: 900; }
 .wc-inv-dt .pill.cap { background: #EAF1F8; color: #163A5F; border: 1px solid #C9D8EA; }
 .wc-inv-dt .pill.ret { background: #FBF3E2; color: #8A6A1F; border: 1px solid #EBD9AE; }
-.wc-inv-dt b.prf { color: #1F6B6B; font-size: 15px; } .wc-inv-dt b.yr { color: #8A6A1F; font-size: 15px; }
+.wc-inv-dt b.prf { color: #1F6B6B; font-size: 15px; } .wc-inv-dt b.irr { color: #1F4F7A; font-size: 15px; }
+.wc-inv-dt thead th:last-child { background: #1F6B6B; } .wc-inv-dt b.yr { color: #8A6A1F; font-size: 15px; }
 .wc-inv-dt tfoot td { background: #F1F5F9; padding: .9rem .8rem; text-align: center; font-weight: 900; color: #0E2742; border-top: 2px solid #163A5F; white-space: nowrap; }
 .wc-inv-dt tfoot td:first-child { text-align: right; padding-right: 1.1rem; }
 .wc-db-inv-tbl td.wc-db-inv-in { font-size: 12px; font-weight: 800; color: #1F6B6B; min-width: 170px; white-space: normal; line-height: 1.8; }
@@ -1145,6 +1147,9 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-cs-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 1.1rem; align-items: stretch; }
 .wc-cs-row-b { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); margin-top: 1rem; }
 .wc-cs-row-b .wc-table-wrap { overflow-x: auto; }
+.wc-mpill { display: inline-block; border-radius: 999px; padding: .15rem .6rem; font-size: 12px; font-weight: 900; white-space: nowrap; }
+.wc-mpill.cap { background: #EAF1F8; color: #163A5F; border: 1px solid #C9D8EA; }
+.wc-mpill.ret { background: #FBF3E2; color: #8A6A1F; border: 1px solid #EBD9AE; }
 .wc-cs-row-b .wc-pd-table th, .wc-cs-row-b .wc-pd-table td { white-space: nowrap; padding-left: .55rem; padding-right: .55rem; }
 .wc-cs-panel { background: #F8FAFC; border: 1px solid #EDF2F7; border-radius: 1.2rem; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
 .wc-cs-viz { background: #fff; border: 1px solid #EDF2F7; border-radius: 1.2rem; padding: 1rem 1.1rem; min-width: 0; }
@@ -1186,6 +1191,18 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-cs-inline { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
 .wc-cs-mini { border: 1px solid #E2E8F0; background: #fff; border-radius: .7rem; padding: .3rem .7rem; font: inherit; font-size: 11.5px; font-weight: 900; color: #163A5F; cursor: pointer; }
 .wc-cs-mini:hover { background: #F1F5F9; }
+.wc-cs-lumps { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: .8rem; }
+.wc-cs-lumps > div { background: #F4F7FB; border: 1px solid #E2E8F0; border-right: 4px solid #163A5F; border-radius: .9rem; padding: .55rem .75rem; }
+.wc-cs-lumps small { display: block; font-size: 11.5px; font-weight: 900; color: #475569; }
+.wc-cs-lumps b { display: block; font-size: 1.15rem; font-weight: 900; color: #0E2742; margin: .1rem 0; }
+.wc-cs-lumps span { font-size: 11px; font-weight: 800; color: #94a3b8; }
+.wc-cs-order { display: flex; align-items: stretch; gap: .4rem; }
+.wc-cs-order > div { flex: 1; background: #fff; border: 1px solid #E2E8F0; border-top: 3px solid #163A5F; border-radius: .8rem; padding: .5rem .6rem; }
+.wc-cs-order > div.f { border-top-color: #C9A24A; }
+.wc-cs-order b { display: inline-flex; width: 20px; height: 20px; border-radius: 50%; background: #163A5F; color: #E2C276; font-size: 11px; align-items: center; justify-content: center; margin-left: .3rem; }
+.wc-cs-order span { font-size: 12px; font-weight: 900; color: #0E2742; }
+.wc-cs-order small { display: block; font-size: 11px; font-weight: 800; color: #64748b; margin-top: .2rem; }
+.wc-cs-order i { align-self: center; font-style: normal; font-weight: 900; color: #C9A24A; }
 .wc-cs-kpis { margin-bottom: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
 @media (max-width: 900px) { .wc-cs-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
 .wc-cs-compo { background: #F8FAFC; border: 1px solid #EDF2F7; border-radius: 1.2rem; padding: 1rem 1.1rem; }
@@ -1324,7 +1341,7 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-db-hero-figs > .hl:first-child { grid-column: 1 / -1; }
 .wc-db-hero-figs .gold { background: rgba(201,162,74,.2); border-color: rgba(201,162,74,.6); } .wc-db-hero-figs .gold b { color: #E2C276; }
 .wc-db-hero-figs .neg { background: rgba(224,122,95,.18); border-color: rgba(224,122,95,.6); } .wc-db-hero-figs .neg b { color: #F4A58F; }
-.wc-db-rings { display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+.wc-db-rings { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }
 .wc-db-ring { text-align: center; background: rgba(255,255,255,.05); border-radius: 1.1rem; padding: .7rem .4rem; }
 .wc-db-ring svg { width: 100%; max-width: 104px; }
 .wc-db-ring b { display: block; font-size: 12px; font-weight: 900; margin-top: .25rem; }
@@ -1456,7 +1473,8 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-db-pcard-big small { display: block; font-size: 11px; font-weight: 900; color: #E9D9B0; }
 .wc-db-pcard-big b { font-size: 1.35rem; font-weight: 900; color: #E2C276; }
 .wc-db-pcard-big span { font-size: 11px; font-weight: 800; color: #cbd5e1; margin-right: .25rem; }
-.wc-db-pcard-rois { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; margin-top: .55rem; }
+.wc-db-pcard-rois { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .45rem; margin-top: .55rem; }
+.wc-db-pcard-rois > div.irr { background: #EEF3F9; } .wc-db-pcard-rois .irr b { color: #1F4F7A; }
 .wc-db-pcard-rois > div { background: #F0F9F8; border-radius: .8rem; padding: .5rem .6rem; }
 .wc-db-pcard-rois > div.yr { background: #FBF6EA; }
 .wc-db-pcard-rois small { display: block; font-size: 10.5px; font-weight: 900; color: #475569; line-height: 1.4; }
@@ -7104,7 +7122,7 @@ const CapitalHero = ({
 };
 // ===== هيكلة رأس المال: الإنتاجية ونوع التمويل =====
 // فترات الإنتاجية المتاحة
-const WC_PERIODS = [6, 12];
+const WC_PERIODS = [6];
 // محفظة المستثمرين الافتراضية (نسبة كل مستثمر من التمويل المطلوب)
 const WC_INV_DEF = [{
   name: 'المستثمر الأول',
@@ -7130,7 +7148,7 @@ const wcInvEntryTxt = (v, months) => {
   }
   return out.join(' - ');
 };
-const WC_INV_MODES = [['pro', 'بالتناسب في كل شهر'], ['custom', 'تحديد ممولي كل شهر']];
+const WC_INV_MODES = [['pro', 'بالتناسب في كل شهر']];
 // حساب حصة وعائد كل مستثمر من دفعات التمويل الشهرية
 // pro: كل مستثمر بحصته في كل شهر • custom: يُكتب مبلغ كل مستثمر في كل شهر (وإن لم يُكتب يُحسب بحصته)
 const wcInvCalc = (P, trAll, rr) => {
@@ -7139,7 +7157,7 @@ const wcInvCalc = (P, trAll, rr) => {
     pct: Math.max(0, safeNum(v && v.pct)),
     amounts: v && Array.isArray(v.amounts) ? v.amounts.map(x => Math.max(0, safeNum(x))) : null
   }));
-  const mode = P.invMode === 'custom' ? 'custom' : 'pro';
+  const mode = 'pro'; // طريقة واحدة: كل مستثمر يدخل بحصته في كل دفعة
   const pSum = list.reduce((a, v) => a + v.pct, 0);
   const fTot = trAll.reduce((a, t) => a + t.amt, 0);
   const den = Math.max(pSum, 100);
@@ -7310,7 +7328,10 @@ const wcProdCalc = (P, roc) => {
   const prodS = Array.from({
     length: n
   }, (_, i) => manual && Array.isArray(P.prodManual) ? Math.max(0, safeNum(P.prodManual[i])) : extProd / n);
-  const extS = prodS.map(v => v / (1 + r)),
+  // التمويل يُدفع على دفعتين مقدماً: الأولى في الشهر 1 بقيمة النصف الأول من الإنتاجية، والثانية في أول النصف الثاني بقيمة باقي الأشهر
+  const fundHalf = Math.ceil(n / 2);
+  const extM = prodS.map(v => v / (1 + r));
+  const extS = extM.map((v, i) => i === 0 ? extM.slice(0, fundHalf).reduce((a, x) => a + x, 0) : i === fundHalf ? extM.slice(fundHalf).reduce((a, x) => a + x, 0) : 0),
     teamS = ser(P.teamManual, teamFund);
   const rows = Array.from({
     length: H
@@ -7323,19 +7344,24 @@ const wcProdCalc = (P, roc) => {
     pct: i < m ? pct[i] : 0,
     bill: pSum > 0 && i < m ? total * pct[i] / pSum : 0
   }));
-  // توزيع رأس المال والأرباح من الفوترة (التحصيل): بعد هامش الأمان، على فترات توزيع، وبنسب النتيجة النهائية
+  // توزيع رأس المال والأرباح من الفوترة (التحصيل): بعد هامش الأمان، على فترات توزيع
+  // pro: كل توزيع يُقسم بنسب النتيجة النهائية • capfirst: رأس المال أولاً حتى يكتمل، ثم الأرباح بين الممول ووسام الاتحاد
   const distFreq = [6, 12].includes(Math.round(safeNum(P.distFreq))) ? Math.round(safeNum(P.distFreq)) : 6;
   const distMargin = Math.max(0, P.distMargin === undefined || P.distMargin === null ? 500000 : safeNum(P.distMargin));
+  const distMethod = 'capfirst'; // رأس المال أولاً لكل ممول حسب حصته، ثم الأرباح بعد سداد كل رأس المال
+  const invSplit = 'fifo';
   const shC = total > 0 ? (extFund + teamFund) / total : 0,
     shF = total > 0 ? funderNet / total : 0,
     shW = total > 0 ? Math.max(0, total - extFund - teamFund - funderNet) / total : 0;
+  const pF = shF + shW > 0 ? shF / (shF + shW) : 0;
   let lastBill = -1;
   rows.forEach((r, i) => {
     if (r.bill > 0.5) lastBill = i;
   });
   {
     let cum = 0,
-      paid = 0;
+      paid = 0,
+      capLeft = extFund + teamFund;
     rows.forEach((r, i) => {
       cum += r.bill;
       const isEnd = i === lastBill;
@@ -7347,67 +7373,170 @@ const wcProdCalc = (P, roc) => {
       }
       r.avail = avail;
       r.dist = D;
-      r.dCap = D * shC;
-      r.dFun = D * shF;
-      r.dWes = D * shW;
+      if (distMethod === 'capfirst') {
+        const c = Math.min(D, capLeft);
+        capLeft -= c;
+        r.dCap = c;
+        r.dFun = (D - c) * pF;
+        r.dWes = (D - c) * (1 - pF);
+      } else {
+        r.dCap = D * shC;
+        r.dFun = D * shF;
+        r.dWes = D * shW;
+      }
       paid += D;
       r.after = cum - paid;
     });
   }
-  // العائد السنوي: لكل مبلغ تمويل شهري، من شهر تمويله حتى استرداد رأس ماله وربحه (FIFO)، ثم المتوسط
+  // العائد السنوي: لكل مبلغ تمويل شهري، من شهر تمويله حتى استرداد رأس ماله وربحه (الأقدم أولاً)، ثم المتوسط
   const rr = extFund > 0 ? funderNet / extFund : 0;
   const fSum = extS.reduce((a, v) => a + v, 0);
-  const capCum = [];
-  rows.reduce((a, r) => (capCum.push(a + r.dCap * (extFund + teamFund > 0 ? extFund / (extFund + teamFund) : 0)), capCum[capCum.length - 1]), 0);
+  const extPart = extFund + teamFund > 0 ? extFund / (extFund + teamFund) : 0;
+  const capCum = [],
+    prfCum = [];
+  rows.reduce((a, r) => (capCum.push(a + r.dCap * extPart), capCum[capCum.length - 1]), 0);
+  rows.reduce((a, r) => (prfCum.push(a + r.dFun), prfCum[prfCum.length - 1]), 0);
   let fc = 0;
   const trAll = extS.map((v, i) => {
     fc += v;
     const thr = fSum > 0 ? fc / fSum * extFund : 0;
+    const thrP = fSum > 0 ? fc / fSum * funderNet : 0;
     const k = capCum.findIndex(c => c >= thr - 0.5);
-    const rec = k >= 0 ? k + 1 : H;
+    const kp = funderNet > 0.5 ? prfCum.findIndex(c => c >= thrP - 0.5) : k;
+    const capRec = k >= 0 ? k + 1 : H,
+      prfRec = kp >= 0 ? kp + 1 : H;
+    const rec = Math.max(capRec, prfRec);
     const held = Math.max(1, rec - (i + 1) + 1);
     return {
       m: i + 1,
       amt: v,
       prof: v * rr,
       rec,
+      capRec,
+      prfRec,
       held,
       annual: rr * 100 * 12 / held
     };
   });
   const tranches = trAll.filter(t => t.amt > 0.5);
   const inv = wcInvCalc(P, tranches, rr);
-  // أشهر استلام كل مستثمر لرأس ماله وعائده: التوزيعات تسدد دفعات التمويل بالأقدم أولاً، والربح يُصرف مع رأس المال بنفس النسبة
+  // العائد الداخلي السنوي (IRR): التمويل أول كل شهر، والتوزيع في شهره
+  const wcIrr = cf => {
+    const npv = r => cf.reduce((a, [t, c]) => a + c / Math.pow(1 + r, t), 0);
+    if (!cf.some(([, c]) => c > 0) || !cf.some(([, c]) => c < 0)) return 0;
+    let lo = -0.99,
+      hi = 1;
+    if (npv(hi) > 0) return 0;
+    for (let n = 0; n < 120; n++) {
+      const mid = (lo + hi) / 2;
+      if (npv(mid) > 0) lo = mid;else hi = mid;
+    }
+    return (Math.pow(1 + (lo + hi) / 2, 12) - 1) * 100;
+  };
+  const irr = wcIrr([...extS.map((v, i) => [i, -v]), ...rows.map((r, j) => [j + 1, r.dCap * extPart + r.dFun])]);
+  // نصيب كل مستثمر من التوزيعات: الأقدم أولاً، أو بالوزن الزمني (النِّمَر = رأس المال القائم × الأشهر)
   {
-    let c0 = 0;
-    const tb = tranches.map(t => {
-      const a = fSum > 0 ? c0 / fSum * extFund : 0;
-      c0 += t.amt;
-      return [a, fSum > 0 ? c0 / fSum * extFund : 0];
-    });
-    const fr = (k, c) => {
-      const [a, b] = tb[k];
-      if (c >= b - 0.5) return 1;
-      return b > a ? Math.min(1, Math.max(0, (c - a) / (b - a))) : 0;
-    };
-    inv.list.forEach(v => {
-      const prev = tranches.map(() => 0);
-      let first = 0,
-        last = 0;
-      capCum.forEach((c, j) => {
-        let got = 0;
+    const L = inv.list;
+    const out = L.map(v => tranches.map((t, k) => ({
+      m: t.m,
+      x: v.parts[k] || 0
+    })));
+    const capRec = L.map(() => rows.map(() => 0)),
+      prfRec = L.map(() => rows.map(() => 0));
+    const nimar = L.map(() => 0);
+    if (invSplit === 'fifo') {
+      // رأس المال والأرباح على الدفعات بالأقدم أولاً، وداخل كل دفعة حسب مساهمة كل مستثمر فيها
+      let c0 = 0;
+      const tb = tranches.map(t => {
+        const a = c0;
+        c0 += t.amt;
+        return [a, c0];
+      });
+      const fr = (k, c, scale) => {
+        const [a, b] = tb[k];
+        const A = fSum > 0 ? a / fSum * scale : 0,
+          B = fSum > 0 ? b / fSum * scale : 0;
+        if (c >= B - 0.5) return 1;
+        return B > A ? Math.min(1, Math.max(0, (c - A) / (B - A))) : 0;
+      };
+      const pc0 = tranches.map(() => 0),
+        pp0 = tranches.map(() => 0);
+      rows.forEach((r, j) => {
         tranches.forEach((t, k) => {
-          const f = fr(k, c);
-          got += (v.parts[k] || 0) * (f - prev[k]);
-          prev[k] = f;
+          const fc1 = fr(k, capCum[j], extFund),
+            fp1 = funderNet > 0.5 ? fr(k, prfCum[j], funderNet) : 0;
+          const dc = fc1 - pc0[k],
+            dp = fp1 - pp0[k];
+          pc0[k] = fc1;
+          pp0[k] = fp1;
+          if (dc > 0 || dp > 0) L.forEach((v, i) => {
+            const x = v.parts[k] || 0;
+            capRec[i][j] += x * dc;
+            prfRec[i][j] += x * rr * dp;
+          });
         });
-        if (got > 0.5) {
-          if (!first) first = j + 1;
-          last = j + 1;
+      });
+    } else {
+      // بالوزن الزمني: كل توزيع لرأس المال يُقسم حسب (رأس المال القائم × عمره)، والأرباح حسب مجموع النِّمَر
+      rows.forEach((r, j) => {
+        const mth = j + 1;
+        L.forEach((v, i) => out[i].forEach(o => {
+          if (o.m <= mth) nimar[i] += o.x;
+        }));
+        let pool = r.dCap * extPart;
+        for (let it = 0; it < 12 && pool > 0.5; it++) {
+          const w = out.map(ts => ts.reduce((a, o) => a + (o.m <= mth ? o.x * (mth - o.m + 1) : 0), 0));
+          const W = w.reduce((a, x) => a + x, 0);
+          if (W <= 0) break;
+          let used = 0;
+          out.forEach((ts, i) => {
+            const own = ts.reduce((a, o) => a + (o.m <= mth ? o.x : 0), 0);
+            let g = Math.min(pool * w[i] / W, own),
+              rem = g;
+            ts.forEach(o => {
+              if (o.m <= mth && rem > 0) {
+                const t = Math.min(rem, o.x);
+                o.x -= t;
+                rem -= t;
+              }
+            });
+            capRec[i][j] += g;
+            used += g;
+          });
+          pool -= used;
+          if (used < 0.5) break;
         }
       });
-      v.capFrom = first;
-      v.capTo = last;
+      const NS = nimar.reduce((a, x) => a + x, 0);
+      rows.forEach((r, j) => L.forEach((v, i) => {
+        prfRec[i][j] += NS > 0 ? r.dFun * nimar[i] / NS : 0;
+      }));
+    }
+    const lastOf = a => {
+      let f = 0,
+        l = 0;
+      a.forEach((x, j) => {
+        if (x > 0.5) {
+          if (!f) f = j + 1;
+          l = j + 1;
+        }
+      });
+      return [f, l];
+    };
+    L.forEach((v, i) => {
+      const [cf1, cl] = lastOf(capRec[i]);
+      const [pf1, pl] = lastOf(prfRec[i]);
+      v.capFrom = cf1;
+      v.capTo = cl;
+      v.prfFrom = pf1;
+      v.prfTo = pl;
+      if (invSplit === 'time') {
+        v.profit = prfRec[i].reduce((a, x) => a + x, 0);
+        v.back = v.amount + v.profit;
+        v.roi = v.amount > 0 ? v.profit / v.amount * 100 : 0;
+      }
+      v.nimar = invSplit === 'time' ? nimar[i] : tranches.reduce((a, t, k) => a + (v.parts[k] || 0) * Math.max(1, cl - t.m + 1), 0);
+      v.irr = wcIrr([...tranches.map((t, k) => [t.m - 1, -(v.parts[k] || 0)]), ...rows.map((r, j) => [j + 1, capRec[i][j] + prfRec[i][j]])]);
     });
   }
   const roiAnnual = tranches.length ? tranches.reduce((a, t) => a + t.annual, 0) / tranches.length : roiAnnualSimple;
@@ -7418,6 +7547,10 @@ const wcProdCalc = (P, roc) => {
     total,
     distFreq,
     distMargin,
+    distMethod,
+    invSplit,
+    fundHalf,
+    irr,
     inv,
     shC,
     shF,
@@ -7551,19 +7684,19 @@ const WcInvPortfolio = ({
   const gap = Math.max(0, I.fTot - I.covered);
   const ok = gap < 1;
   const NOTE = {
-    pro: 'بالتناسب في كل شهر: كل مستثمر يدخل بحصته في تمويل كل شهر، فالعائد واحد للجميع والربح يختلف حسب المبلغ.',
+    pro: 'كل مستثمر يدخل بحصته في كل دفعة تمويل، فالعائد على الاستثمار واحد للجميع والربح حسب المبلغ. يُسترد رأس المال أولاً حسب الحصص، ثم تُصرف الأرباح بعد سداد كل رأس المال.',
     custom: 'تحديد ممولي كل شهر: اكتب في الخريطة المبلغ الذي يموّله كل مستثمر في كل شهر (اترك صفراً لمن لا يموّل الشهر). العائد على الاستثمار واحد للجميع، والعائد السنوي حسب أشهر التمويل وموعد الاسترداد.'
   };
   const MAP_EL = h("div", {
     className: "wc-inv-map"
   }, h("div", {
     className: "wc-inv-map-h"
-  }, h("b", null, "خريطة التمويل الشهري"), cust ? h("span", {
+  }, h("b", null, "خريطة دفعات التمويل"), cust ? h("span", {
     className: "wc-inv-map-tools"
   }, "اكتب أو الصق المبالغ بالريال (يمكن لصق جدول من إكسل)", h("button", {
     className: "wc-cs-mini",
     onClick: resetCells
-  }, "تعبئة بالتناسب")) : h("span", null, "من يموّل كل شهر وبأي مبلغ (مليون ريال)")), h("div", {
+  }, "تعبئة بالتناسب")) : h("span", null, "نصيب كل مستثمر من كل دفعة (مليون ريال)")), h("div", {
     className: "wc-table-wrap wc-table-scroll"
   }, h("table", {
     className: `wc-inv-mtx ${cust ? 'edit' : ''}`
@@ -7644,11 +7777,13 @@ const WcInvPortfolio = ({
     className: "wc-inv-rows"
   }, h("div", null, h("span", null, "صافي الربح"), h("b", {
     className: "f"
-  }, fd(v.profit))), h("div", null, h("span", null, "إجمالي المسترد (رأس المال + الربح)"), h("b", null, fd(v.back))), h("div", null, h("span", null, "أشهر التمويل"), h("b", null, !v.nMonths ? '—' : v.from === v.to ? `الشهر ${v.from}` : v.nMonths === v.to - v.from + 1 ? `من ${v.from} إلى ${v.to}` : `${v.nMonths} أشهر`)), h("div", null, h("span", null, "شهر الاسترداد الكامل"), h("b", null, v.rec || '—'))), h("div", {
+  }, fd(v.profit))), h("div", null, h("span", null, "إجمالي المسترد (رأس المال + الربح)"), h("b", null, fd(v.back))), h("div", null, h("span", null, "دفعات التمويل"), h("b", null, wcInvEntryTxt(v, I.months))), h("div", null, h("span", null, "شهر الاسترداد الكامل"), h("b", null, v.rec || '—'))), h("div", {
     className: "wc-inv-rois"
   }, h("div", null, h("small", null, "العائد على الاستثمار"), h("b", null, pc(v.roi, 1))), h("div", {
     className: "yr"
-  }, h("small", null, "العائد السنوي"), h("b", null, pc(v.annual, 1)))))));
+  }, h("small", null, "العائد السنوي"), h("b", null, pc(v.annual, 1))), h("div", {
+    className: "irr"
+  }, h("small", null, "IRR"), h("b", null, pc(v.irr, 1)))))));
   return h("div", {
     className: "wc-pd-card wc-inv"
   }, h("div", {
@@ -7662,15 +7797,7 @@ const WcInvPortfolio = ({
     className: "w-5 h-5"
   })), h("div", null, h("b", null, "محفظة المستثمرين"), h("small", null, "توزيع التمويل المطلوب لإنتاجية ", R.n, " شهر على المستثمرين"))), h("div", {
     className: "wc-inv-tools"
-  }, h("div", {
-    className: "wc-seg wc-seg-sm wc-inv-modes"
-  }, WC_INV_MODES.map(([k, l]) => h("button", {
-    key: k,
-    className: I.mode === k ? 'active' : '',
-    onClick: () => set({
-      invMode: k
-    })
-  }, l))), I.list.length < 10 && h("button", {
+  }, I.list.length < 10 && h("button", {
     className: "wc-inv-btn",
     onClick: add
   }, h(Icon, {
@@ -7796,7 +7923,7 @@ const ProdStructure = ({
   const teamMis = R.manual && showTeam && Math.abs(R.teamFSum - R.teamFund) > 10;
   // شريط تكوين الإنتاجية
   const segs = [['التكاليف (التمويل المطلوب)', R.totalCost, 'c'], R.mgmt > 0 && ['تكاليف الإدارة', R.mgmt, 'g'], ['صافي ربح وسام الاتحاد', Math.max(0, R.wesNet), 'w'], showExt && ['صافي ربح التمويل الخارجي', R.funderNet, 'f']].filter(Boolean);
-  const kpis = [['الإنتاجية المتوقعة', fd(R.total), `خلال ${wcMonthsTxt(R.n)}`, 'trending-up', ''], ['إجمالي التكاليف', fd(R.totalCost), R.type === 'mix' ? `تمويل خارجي ${fd(R.extFund)} + فريق ${fd(R.teamFund)}` : R.type === 'ext' ? 'التمويل المطلوب' : 'مستحقات الفريق الخارجي', 'wallet', ''], ['صافي الربح', fd(R.netProfit), R.mgmt > 0 ? `بعد تكاليف الإدارة ${fd(R.mgmt)}` : 'الإنتاجية − التكاليف', 'badge-dollar-sign', 'hl'], ['صافي ربح وسام الاتحاد', fd(R.wesNet), R.type === 'mix' ? `${fd(R.wesExt)} من التمويل + ${fd(R.teamWes)} من الفريق` : R.type === 'ext' ? `${formatDisplay(R.wsPct, 1)}% من صافي الربح` : `${formatDisplay(R.twPct, 1)}% من الإنتاجية${R.mgmt > 0 ? ' − تكاليف الإدارة' : ''}`, 'building-2', 'w'], showExt && ['صافي ربح التمويل الخارجي', fd(R.funderNet), `${formatDisplay(100 - R.wsPct, 1)}% من صافي ربح التمويل`, 'landmark', 'f'], showExt && ['معدل العائد على الاستثمار', wcH("bdi", null, formatDisplay(R.roi, 1), "%"), wcH(React.Fragment, null, "صافي ربح التمويل ÷ مبلغ التمويل", wcH("br", null), "على فترة التحصيل (الفوترة) ", wcMonthsTxt(R.H), " — إنتاجية ", R.n, " شهر"), 'percent', 'f'], showExt && ['معدل العائد السنوي', wcH("bdi", null, formatDisplay(R.roiAnnual, 1), "%"), wcH(React.Fragment, null, "متوسط العائد السنوي لكل مبلغ تمويل", wcH("br", null), "حتى استرداد رأس ماله وربحه"), 'calendar-clock', 'f']].filter(Boolean);
+  const kpis = [['الإنتاجية المتوقعة', fd(R.total), `خلال ${wcMonthsTxt(R.n)}`, 'trending-up', ''], ['إجمالي التكاليف', fd(R.totalCost), R.type === 'mix' ? `تمويل خارجي ${fd(R.extFund)} + فريق ${fd(R.teamFund)}` : R.type === 'ext' ? 'التمويل المطلوب' : 'مستحقات الفريق الخارجي', 'wallet', ''], ['صافي الربح', fd(R.netProfit), R.mgmt > 0 ? `بعد تكاليف الإدارة ${fd(R.mgmt)}` : 'الإنتاجية − التكاليف', 'badge-dollar-sign', 'hl'], ['صافي ربح وسام الاتحاد', fd(R.wesNet), R.type === 'mix' ? `${fd(R.wesExt)} من التمويل + ${fd(R.teamWes)} من الفريق` : R.type === 'ext' ? `${formatDisplay(R.wsPct, 1)}% من صافي الربح` : `${formatDisplay(R.twPct, 1)}% من الإنتاجية${R.mgmt > 0 ? ' − تكاليف الإدارة' : ''}`, 'building-2', 'w'], showExt && ['صافي ربح التمويل الخارجي', fd(R.funderNet), `${formatDisplay(100 - R.wsPct, 1)}% من صافي ربح التمويل`, 'landmark', 'f'], showExt && ['معدل العائد على الاستثمار', wcH("bdi", null, formatDisplay(R.roi, 1), "%"), wcH(React.Fragment, null, "صافي ربح التمويل ÷ مبلغ التمويل", wcH("br", null), "على فترة التحصيل (الفوترة) ", wcMonthsTxt(R.H), " — إنتاجية ", R.n, " شهر"), 'percent', 'f'], showExt && ['معدل العائد السنوي', wcH("bdi", null, formatDisplay(R.roiAnnual, 1), "%"), wcH(React.Fragment, null, "متوسط العائد السنوي لكل مبلغ تمويل", wcH("br", null), "حتى استرداد رأس ماله وربحه"), 'calendar-clock', 'f'], showExt && ['العائد الداخلي السنوي (IRR)', wcH("bdi", null, formatDisplay(R.irr, 1), "%"), wcH(React.Fragment, null, "للتمويل الخارجي بتوقيت كل مبلغ", wcH("br", null), "تمويلاً واستلاماً"), 'activity', 'f']].filter(Boolean);
   const steps = [];
   if (showExt) {
     steps.push([`التمويل المطلوب = ${R.type === 'mix' ? 'إنتاجية التمويل الخارجي' : 'الإنتاجية'} ÷ (100% + العائد على التكلفة)`, `${fd(R.extProd)} ÷ ${formatDisplay(100 + R.roc, 2)}% = ${fd(R.extFund)}`]);
@@ -7805,6 +7932,7 @@ const ProdStructure = ({
     steps.push([`صافي ربح التمويل الخارجي = صافي الربح × ${formatDisplay(100 - R.wsPct, 1)}%`, fd(R.funderNet)]);
     steps.push(['معدل العائد على الاستثمار = صافي ربح التمويل الخارجي ÷ مبلغ التمويل', `${fd(R.funderNet)} ÷ ${fd(R.extFund)} = ${formatDisplay(R.roi, 1)}%`]);
     steps.push(['معدل العائد السنوي = متوسط العائد السنوي لكل مبلغ تمويل حتى استرداد رأس ماله وربحه', `${formatDisplay(R.roiAnnual, 1)}%`]);
+    steps.push(['العائد الداخلي السنوي (IRR) = نسبة الخصم التي تجعل صافي قيمة التمويل والتوزيعات بتوقيتها صفراً', `${formatDisplay(R.irr, 1)}%`]);
   }
   if (showTeam) {
     steps.push([`حصة وسام الاتحاد من ${R.type === 'mix' ? 'إنتاجية الفريق الخارجي' : 'الإنتاجية'} (${formatDisplay(R.twPct, 1)}%)`, `${fd(R.teamProd)} × ${formatDisplay(R.twPct, 1)}% = ${fd(R.teamWes)}`]);
@@ -7952,7 +8080,7 @@ const ProdStructure = ({
     className: "wc-cs-viz"
   }, h("div", {
     className: "wc-cs-viz-h"
-  }, h("b", null, "الإنتاجية الشهرية"), h("span", null, "مليون ريال • الإجمالي ", fd(R.prodSum))), bars(prodVals, 'p')))), step(2, 'landmark', 'التمويل المطلوب', 'يموّل المستثمرون تكاليف الإنتاجية فقط؛ نحسبها بقسمة الإنتاجية على (100% + العائد على التكلفة).', h("div", {
+  }, h("b", null, "الإنتاجية الشهرية"), h("span", null, "مليون ريال • الإجمالي ", fd(R.prodSum))), bars(prodVals, 'p')))), step(2, 'landmark', 'التمويل المطلوب', 'يموّل المستثمرون تكاليف الإنتاجية فقط؛ نحسبها بقسمة الإنتاجية على (100% + العائد على التكلفة)، وتُدفع على دفعتين مقدماً.', h("div", {
     className: "wc-cs-row"
   }, h("div", {
     className: "wc-cs-panel"
@@ -7963,11 +8091,15 @@ const ProdStructure = ({
   }, h(Icon, {
     name: "info",
     className: "w-4 h-4"
-  }), h("span", null, "العائد على التكلفة ", h("b", null, pc(R.roc, 2)), " يأتي من صفحة الإيرادات والتكاليف والأرباح (صافي الربح ÷ التكاليف لإنتاجية الوسام). تمويل كل شهر = إنتاجية الشهر ÷ ", pc(100 + R.roc, 2), "."))), h("div", {
+  }), h("span", null, "العائد على التكلفة ", h("b", null, pc(R.roc, 2)), " يأتي من صفحة الإيرادات والتكاليف والأرباح (صافي الربح ÷ التكاليف لإنتاجية الوسام). يُدفع التمويل مقدماً على دفعتين: الأولى في الشهر 1 بقيمة إنتاجية الأشهر 1–", R.fundHalf, "، والثانية في الشهر ", R.fundHalf + 1, " بقيمة إنتاجية الأشهر ", R.fundHalf + 1, "–", R.n, "."))), h("div", {
     className: "wc-cs-viz"
   }, h("div", {
     className: "wc-cs-viz-h"
-  }, h("b", null, "التمويل الشهري"), h("span", null, "مليون ريال • الإجمالي ", fd(R.extFSum))), bars(fundVals, 'f')))), step(3, 'pie-chart', 'صافي الربح وتقسيمه', 'الفرق بين الإنتاجية والتمويل هو صافي الربح، ويُقسم بين وسام الاتحاد والتمويل الخارجي بالنسبة المتفق عليها.', h("div", {
+  }, h("b", null, "دفعات التمويل"), h("span", null, "مليون ريال • الإجمالي ", fd(R.extFSum))), bars(fundVals, 'f'), h("div", {
+    className: "wc-cs-lumps"
+  }, R.rows.filter(r => r.extF > 0.5).map((r, i) => h("div", {
+    key: i
+  }, h("small", null, "الدفعة ", i === 0 ? 'الأولى' : 'الثانية', " • الشهر ", r.m), h("b", null, fd(r.extF)), h("span", null, i === 0 ? `مقدماً لإنتاجية الأشهر 1–${R.fundHalf}` : `مقدماً لإنتاجية الأشهر ${R.fundHalf + 1}–${R.n}`))))))), step(3, 'pie-chart', 'صافي الربح وتقسيمه', 'الفرق بين الإنتاجية والتمويل هو صافي الربح، ويُقسم بين وسام الاتحاد والتمويل الخارجي بالنسبة المتفق عليها.', h("div", {
     className: "wc-cs-row"
   }, h("div", {
     className: "wc-cs-panel"
@@ -8001,10 +8133,10 @@ const ProdStructure = ({
     className: "f"
   }, h("small", null, "صافي ربح التمويل الخارجي"), h("b", null, fd(R.funderNet)), h("span", null, pc(100 - R.wsPct, 0), " من صافي الربح")), h("div", {
     className: "w"
-  }, h("small", null, "صافي ربح وسام الاتحاد"), h("b", null, fd(R.wesExt)), h("span", null, pc(R.wsPct, 0), " من صافي الربح")))))), step(4, 'users', 'محفظة المستثمرين', 'يتوزع التمويل المطلوب على المستثمرين بطريقتين: بالتناسب في كل شهر، أو بتحديد ممولي كل شهر وكتابة مبلغ كل مستثمر.', h(WcInvPortfolio, {
+  }, h("small", null, "صافي ربح وسام الاتحاد"), h("b", null, fd(R.wesExt)), h("span", null, pc(R.wsPct, 0), " من صافي الربح")))))), step(4, 'users', 'محفظة المستثمرين', 'يتوزع التمويل المطلوب على المستثمرين حسب حصصهم؛ كل مستثمر يدخل بحصته في كل دفعة تمويل، فالعائد واحد للجميع والربح حسب المبلغ.', h(WcInvPortfolio, {
     R,
     set
-  })), step(5, 'receipt', 'التحصيل وتوزيع رأس المال والأرباح', 'تُحصَّل الإنتاجية على أشهر الفوترة، ويوزَّع النقد المتاح على فترات بعد هامش الأمان وبنسب النتيجة النهائية.', h("div", {
+  })), step(5, 'receipt', 'التحصيل وتوزيع رأس المال والأرباح', 'تُحصَّل الإنتاجية على أشهر الفوترة، ويوزَّع النقد المتاح على فترات بعد هامش الأمان: رأس المال أولاً لكل ممول حسب حصته، ثم الأرباح بعد سداد كل رأس المال.', h("div", {
     className: "wc-cs-row"
   }, h("div", {
     className: "wc-cs-panel"
@@ -8035,13 +8167,11 @@ const ProdStructure = ({
     onClick: () => set({
       distFreq: k
     })
-  }, l))), lbl("كل توزيع يُقسم بنسب النتيجة النهائية"), h("div", {
-    className: "wc-pd-shares"
-  }, h("div", null, h("small", null, "استرداد رأس المال"), h("b", null, pc(R.shC * 100, 1))), h("div", {
+  }, l))), lbl("ترتيب التوزيع"), h("div", {
+    className: "wc-cs-order"
+  }, h("div", null, h("b", null, "١"), h("span", null, "استرداد رأس المال لكل ممول حسب حصته"), h("small", null, fd(R.extFund))), h("i", null, "←"), h("div", {
     className: "f"
-  }, h("small", null, "ربح التمويل الخارجي"), h("b", null, pc(R.shF * 100, 1))), h("div", {
-    className: "w"
-  }, h("small", null, "ربح وسام الاتحاد"), h("b", null, pc(R.shW * 100, 1))))), h("div", {
+  }, h("b", null, "٢"), h("span", null, "الأرباح بعد سداد كل رأس المال: الممول ", pc(100 - R.wsPct, 0), " ووسام ", pc(R.wsPct, 0)), h("small", null, fd(R.extNet))))), h("div", {
     className: "wc-cs-viz"
   }, h("div", {
     className: "wc-cs-viz-h"
@@ -8156,13 +8286,17 @@ const ProdStructure = ({
     className: "wc-table-wrap wc-table-scroll"
   }, h("table", {
     className: "wc-table wc-table-compact wc-pd-table"
-  }, h("thead", null, h("tr", null, ['شهر التمويل', 'مبلغ التمويل', 'الربح', 'شهر الاسترداد', 'المدة', 'العائد السنوي'].map((c, i) => h("th", {
+  }, h("thead", null, h("tr", null, ['شهر التمويل', 'مبلغ التمويل', 'الربح', 'شهر استرداد رأس المال', 'شهر العائد', 'المدة', 'العائد السنوي'].map((c, i) => h("th", {
     key: i
   }, c)))), h("tbody", null, R.tranches.map((t, i) => h("tr", {
     key: i
   }, h("td", {
     className: "wc-td-month"
-  }, t.m), h("td", null, fd(t.amt)), h("td", null, fd(t.prof)), h("td", null, t.rec), h("td", null, t.held), h("td", null, pc(t.annual, 1))))), h("tfoot", null, h("tr", null, h("td", null, "المتوسط"), h("td", null, fd(R.tranches.reduce((a, t) => a + t.amt, 0))), h("td", null, fd(R.tranches.reduce((a, t) => a + t.prof, 0))), h("td", null, ""), h("td", null, formatDisplay(R.tranches.reduce((a, t) => a + t.held, 0) / R.tranches.length, 1)), h("td", null, h("b", null, pc(R.roiAnnual, 1))))))))))), step(7, 'table', 'الجدول الشهري التفصيلي', R.manual ? 'الإنتاجية يدوية: عدّل إنتاجية كل شهر ونسبة فوترته من الجدول؛ التمويل والتوزيعات تُحسب تلقائياً.' : 'التمويل = الإنتاجية ÷ (100% + العائد على التكلفة) • نسبة الفوترة قابلة للتعديل • الأشهر المظللة أشهر توزيع.', h("div", {
+  }, t.m), h("td", null, fd(t.amt)), h("td", null, fd(t.prof)), h("td", null, h("span", {
+    className: "wc-mpill cap"
+  }, "الشهر ", t.capRec)), h("td", null, h("span", {
+    className: "wc-mpill ret"
+  }, "الشهر ", t.prfRec)), h("td", null, t.held), h("td", null, pc(t.annual, 1))))), h("tfoot", null, h("tr", null, h("td", null, "المتوسط"), h("td", null, fd(R.tranches.reduce((a, t) => a + t.amt, 0))), h("td", null, fd(R.tranches.reduce((a, t) => a + t.prof, 0))), h("td", null, ""), h("td", null, ""), h("td", null, formatDisplay(R.tranches.reduce((a, t) => a + t.held, 0) / R.tranches.length, 1)), h("td", null, h("b", null, pc(R.roiAnnual, 1))))))))))), step(7, 'table', 'الجدول الشهري التفصيلي', R.manual ? 'الإنتاجية يدوية: عدّل إنتاجية كل شهر ونسبة فوترته من الجدول؛ التمويل يُدفع على دفعتين مقدماً، والتوزيعات تُحسب تلقائياً.' : 'التمويل يُدفع على دفعتين مقدماً • نسبة الفوترة قابلة للتعديل • الأشهر المظللة أشهر توزيع.', h("div", {
     className: "wc-table-wrap wc-table-scroll"
   }, h("table", {
     className: "wc-table wc-table-compact wc-pd-table"
@@ -8669,6 +8803,8 @@ const ExecDashboard2 = ({
     collPct: [...Array(3).fill(0), ...rPct]
   }, rocOf(X.W * 0.9, X.Cp));
   const lastRec = Pr => Pr.tranches.length ? Math.max(...Pr.tranches.map(t => t.rec)) : 0;
+  const lastCap = Pr => Pr.tranches.length ? Math.max(...Pr.tranches.map(t => t.capRec)) : 0;
+  const lastPrf = Pr => Pr.tranches.length ? Math.max(...Pr.tranches.map(t => t.prfRec)) : 0;
   const D3 = delay(3),
     D6 = delay(6),
     C10 = costUp(1.1),
@@ -8701,11 +8837,11 @@ const ExecDashboard2 = ({
       }
     };
   });
-  // مستوى المخاطر ثابت لكل الفترات: يُحسب دائماً من إنتاجية 12 شهر
+  // مستوى المخاطر: يُحسب من إنتاجية 6 أشهر (الفترة الوحيدة في النموذج)
   const rS12 = wcProdSettings({
     prod: {
       ...(prodCap.prod || {}),
-      months: 12
+      months: 6
     }
   });
   const P12 = wcProdCalc(rS12, X.roc);
@@ -8720,7 +8856,7 @@ const ExecDashboard2 = ({
     ic: 'clock-alert',
     t: 'تأخر التحصيل (الفوترة)',
     d: 'تأخر اعتماد المستخلصات أو صرفها من الجهة المالكة يؤخر النقد المتاح للتوزيع ويطيل مدة بقاء رأس المال.',
-    imp: h2 => h2(React.Fragment, null, "تأخر 3 أشهر يخفض العائد السنوي من ", pc(P.roiAnnual, 1), " إلى ", pc(D3.roiAnnual, 1), "، والاسترداد الكامل من الشهر ", lastRec(P), " إلى ", lastRec(D3)),
+    imp: h2 => h2(React.Fragment, null, "تأخر 3 أشهر يخفض العائد السنوي من ", pc(P.roiAnnual, 1), " إلى ", pc(D3.roiAnnual, 1), lastCap(P) === lastCap(D3) ? `، واسترداد رأس المال يبقى في الشهر ${lastCap(P)}` : `، واسترداد رأس المال من الشهر ${lastCap(P)} إلى ${lastCap(D3)}`, lastPrf(P) === lastPrf(D3) ? `، والعائد يبقى في الشهر ${lastPrf(P)}` : `، والعائد من الشهر ${lastPrf(P)} إلى ${lastPrf(D3)}`),
     lv: lvl(P12.roiAnnual - D3_12.roiAnnual, 6, 2),
     m: 'متابعة المستخلصات شهرياً، وهامش أمان نقدي قبل التوزيع، وبند غرامة تأخير أو تمويل مستخلصات.'
   }, {
@@ -8815,6 +8951,12 @@ const ExecDashboard2 = ({
     label: 'معدل العائد السنوي',
     sub: 'على 12 شهراً',
     color: '#E2C276'
+  }), wcH(WcRing, {
+    value: P.irr,
+    max: 50,
+    label: 'العائد الداخلي (IRR)',
+    sub: 'بتوقيت التمويل والتوزيعات',
+    color: '#7DD3C7'
   })))), sec("١", "الإيرادات والتكاليف والأرباح", `لفترة الإنتاجية ${period} شهر — كما في صفحة الإيرادات والتكاليف والأرباح`), wcH("div", {
     className: "wc-db-grid-a"
   }, card('من إنتاجية الوسام إلى صافي الربح', 'مليون ريال', wcH("div", null, wf)), card('ملخص هيكل التكاليف', `لفترة الإنتاجية ${period} شهر`, wcH("div", {
@@ -8963,22 +9105,11 @@ const ExecDashboard2 = ({
     }
   }))), sec("٣", "محفظة المستثمرين", `حصة كل مستثمر من تمويل إنتاجية ${period} شهر وصافي ربحه وعائده — كما في صفحة هيكلة رأس المال`), wcH("div", {
     className: "wc-db-grid-a wc-db-inv"
-  }, wcH("div", {
-    className: "wc-db-invmode"
-  }, wcH("span", null, "طريقة تمويل المحفظة"), wcH("div", {
-    className: "wc-db-invmode-seg"
-  }, WC_INV_MODES.map(([k, l]) => wcH("button", {
-    key: k,
-    className: P.inv.mode === k ? 'active' : '',
-    onClick: () => setInvMode(k)
-  }, wcH(Icon, {
-    name: k === 'pro' ? 'percent' : 'calendar-check',
-    className: "w-4 h-4"
-  }), l))), wcH("small", null, P.inv.mode === 'pro' ? 'كل مستثمر يدخل بحصته في كل شهر — العائد واحد للجميع والربح حسب المبلغ' : 'مبالغ كل مستثمر في كل شهر كما في خريطة التمويل بصفحة هيكلة رأس المال')), card('العائد لكل مستثمر', `التمويل ${(WC_INV_MODES.find(([k]) => k === P.inv.mode) || [, ''])[1]} • رأس المال والعائد يُستردان مع التوزيعات`, wcH("div", {
+  }, card('العائد لكل مستثمر', 'كل مستثمر يموّل بحصته • يُسترد رأس المال أولاً حسب الحصص ثم الأرباح بعد سداد كل رأس المال', wcH("div", {
     className: "wc-inv-dt-wrap"
   }, wcH("table", {
     className: "wc-inv-dt"
-  }, wcH("thead", null, wcH("tr", null, ['المستثمر', 'مبلغ المساهمة', 'دخول رأس المال', 'استرداد رأس المال', 'العائد', 'صافي الربح', 'العائد على الاستثمار', 'العائد السنوي'].map((c, i) => wcH("th", {
+  }, wcH("thead", null, wcH("tr", null, ['المستثمر', 'مبلغ المساهمة', 'دخول رأس المال', 'استرداد رأس المال', 'العائد', 'صافي الربح', 'العائد على الاستثمار', 'العائد السنوي', 'IRR'].map((c, i) => wcH("th", {
     key: i
   }, c)))), wcH("tbody", null, P.inv.list.map(v => wcH("tr", {
     key: v.i
@@ -8989,19 +9120,46 @@ const ExecDashboard2 = ({
     style: {
       background: v.color
     }
-  }, v.i + 1), wcH("div", null, wcH("b", null, v.name), wcH("small", null, "الحصة ", pc(P.inv.covered > 0 ? v.amount / P.inv.covered * 100 : 0, 1)))), wcH("td", null, wcH("b", {
+  }, v.i + 1), wcH("div", null, wcH("b", null, v.name), wcH("small", null, "الحصة ", pc(P.inv.covered > 0 ? v.amount / P.inv.covered * 100 : 0, 1), P.invSplit === 'time' ? ` • النِّمَر ${formatDisplay(v.nimar / 1e6, 1)} م` : ''))), wcH("td", null, wcH("b", {
     className: "amt"
   }, fd(v.amount)), wcH("small", null, "ريال")), wcH("td", {
     className: "ent"
   }, wcInvEntryTxt(v, P.inv.months)), wcH("td", null, v.capTo ? wcH(React.Fragment, null, wcH("span", {
     className: "pill cap"
-  }, "الشهر ", v.capTo), wcH("small", null, v.capFrom && v.capFrom !== v.capTo ? `يبدأ من الشهر ${v.capFrom} • ` : '', fd(v.amount))) : '—'), wcH("td", null, v.capTo ? wcH(React.Fragment, null, wcH("span", {
+  }, "الشهر ", v.capTo), wcH("small", null, v.capFrom && v.capFrom !== v.capTo ? `يبدأ من الشهر ${v.capFrom} • ` : '', fd(v.amount))) : '—'), wcH("td", null, v.prfTo ? wcH(React.Fragment, null, wcH("span", {
     className: "pill ret"
-  }, "الشهر ", v.capTo), wcH("small", null, v.capFrom && v.capFrom !== v.capTo ? `يبدأ من الشهر ${v.capFrom} • ` : '', fd(v.profit))) : '—'), wcH("td", null, wcH("b", {
+  }, "الشهر ", v.prfTo), wcH("small", null, v.prfFrom && v.prfFrom !== v.prfTo ? `يبدأ من الشهر ${v.prfFrom} • ` : '', fd(v.profit))) : '—'), wcH("td", null, wcH("b", {
     className: "prf"
   }, fd(v.profit))), wcH("td", null, wcH("b", null, pc(v.roi, 1))), wcH("td", null, wcH("b", {
     className: "yr"
-  }, pc(v.annual, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1)))))))), card('توزيع التمويل وصافي الربح', 'مليون ريال لكل مستثمر', wcH(WcChart, {
+  }, pc(v.annual, 1))), wcH("td", null, wcH("b", {
+    className: "irr"
+  }, pc(v.irr, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1))), wcH("td", null, wcH("b", null, pc(P.irr, 1)))))))), card('العائد السنوي لكل مبلغ تمويل', 'من شهر الدفع حتى استرداد رأس المال ثم استلام العائد', wcH("div", {
+    className: "wc-inv-dt-wrap"
+  }, wcH("table", {
+    className: "wc-inv-dt"
+  }, wcH("thead", null, wcH("tr", null, ['دفعة التمويل', 'مبلغ التمويل', 'ربح التمويل', 'شهر استرداد رأس المال', 'شهر العائد', 'المدة', 'العائد السنوي'].map((c, i) => wcH("th", {
+    key: i
+  }, c)))), wcH("tbody", null, P.tranches.map((t, i) => wcH("tr", {
+    key: i
+  }, wcH("td", {
+    className: "nm"
+  }, wcH("span", {
+    className: "av",
+    style: {
+      background: i === 0 ? '#163A5F' : '#2E8B8B'
+    }
+  }, i + 1), wcH("div", null, wcH("b", null, "الدفعة ", i === 0 ? 'الأولى' : i === 1 ? 'الثانية' : i + 1), wcH("small", null, "الشهر ", t.m, " • مقدماً"))), wcH("td", null, wcH("b", {
+    className: "amt"
+  }, fd(t.amt))), wcH("td", null, wcH("b", {
+    className: "prf"
+  }, fd(t.prof))), wcH("td", null, wcH("span", {
+    className: "pill cap"
+  }, "الشهر ", t.capRec)), wcH("td", null, wcH("span", {
+    className: "pill ret"
+  }, "الشهر ", t.prfRec)), wcH("td", null, t.held, " شهراً"), wcH("td", null, wcH("b", {
+    className: "yr"
+  }, pc(t.annual, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي / المتوسط"), wcH("td", null, wcH("b", null, fd(P.tranches.reduce((a, t) => a + t.amt, 0)))), wcH("td", null, wcH("b", null, fd(P.tranches.reduce((a, t) => a + t.prof, 0)))), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.capRec))) : ''), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.prfRec))) : ''), wcH("td", null, P.tranches.length ? formatDisplay(P.tranches.reduce((a, t) => a + t.held, 0) / P.tranches.length, 1) : ''), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1)))))))), card('توزيع التمويل وصافي الربح', 'مليون ريال لكل مستثمر', wcH(WcChart, {
     type: 'bar',
     height: 250,
     data: {
@@ -9092,7 +9250,7 @@ const ExecDashboard2 = ({
         }
       }
     }
-  }))), sec("٤", "مقارنة فترات الإنتاجية — التمويل الخارجي", "صافي ربح الممول ومعدل العائد على الاستثمار لكل فترة إنتاجية • اضغط على أي فترة لعرضها"), wcH("div", {
+  }))), all.length > 1 && sec("٤", "مقارنة فترات الإنتاجية — التمويل الخارجي", "صافي ربح الممول ومعدلات العائد و IRR لكل فترة إنتاجية • اضغط على أي فترة لعرضها"), all.length > 1 && wcH("div", {
     className: "wc-db-periods"
   }, all.map(a => wcH("button", {
     key: a.pp,
@@ -9118,7 +9276,9 @@ const ExecDashboard2 = ({
     className: "wc-db-pcard-rois"
   }, wcH("div", null, wcH("small", null, "معدل العائد على الاستثمار"), wcH("b", null, pc(a.Pr.roi, 1)), wcH("em", null, "خلال فترة الإنتاجية")), wcH("div", {
     className: "yr"
-  }, wcH("small", null, "معدل العائد السنوي"), wcH("b", null, pc(a.Pr.roiAnnual, 1)), wcH("em", null, "على 12 شهراً")))))), sec("٥", "بيان المخاطر", `المخاطر المحتملة على تمويل إنتاجية ${period} شهر وأثرها المحسوب على عائد الممول`), wcH("div", {
+  }, wcH("small", null, "معدل العائد السنوي"), wcH("b", null, pc(a.Pr.roiAnnual, 1)), wcH("em", null, "على 12 شهراً")), wcH("div", {
+    className: "irr"
+  }, wcH("small", null, "العائد الداخلي (IRR)"), wcH("b", null, pc(a.Pr.irr, 1)), wcH("em", null, "بتوقيت التدفقات")))))), sec(all.length > 1 ? "٥" : "٤", "بيان المخاطر", `المخاطر المحتملة على تمويل إنتاجية ${period} شهر وأثرها المحسوب على عائد الممول`), wcH("div", {
     className: "wc-db-risk"
   }, wcH("div", {
     className: "wc-db-risk-top"
@@ -9138,7 +9298,7 @@ const ExecDashboard2 = ({
     className: "wc-db-rk-k"
   }, wcH("small", null, "هامش تحمّل انخفاض الإنتاجية"), wcH("b", null, pc(prodTol, 1)), wcH("span", null, "مع بقاء التكاليف كما هي")), wcH("div", {
     className: "wc-db-rk-k c"
-  }, wcH("small", null, "العائد السنوي مع تأخر التحصيل 3 أشهر"), wcH("b", null, pc(D3.roiAnnual, 1)), wcH("span", null, "بدلاً من ", pc(P.roiAnnual, 1)))), wcH("div", {
+  }, wcH("small", null, "العائد السنوي مع تأخر التحصيل 3 أشهر"), wcH("b", null, pc(D3.roiAnnual, 1)), wcH("span", null, "بدلاً من ", pc(P.roiAnnual, 1), " • IRR ", pc(D3.irr, 1), " بدلاً من ", pc(P.irr, 1)))), wcH("div", {
     className: "wc-db-rk-grid"
   }, RISKS.map((r, i) => wcH("div", {
     key: i,
@@ -9154,7 +9314,7 @@ const ExecDashboard2 = ({
     className: "wc-db-rk-imp"
   }, wcH("small", null, "الأثر المتوقع"), wcH("span", null, r.imp(wcH)))))), card('اختبار الحساسية', 'أثر كل سيناريو على عائد الممول — محسوب من نفس النموذج', wcH("table", {
     className: "wc-db-dtable wc-db-rk-tbl"
-  }, wcH("thead", null, wcH("tr", null, ['السيناريو', 'صافي ربح الممول', 'التغير', 'العائد على الاستثمار', 'العائد السنوي', 'الاسترداد الكامل'].map((c, i) => wcH("th", {
+  }, wcH("thead", null, wcH("tr", null, ['السيناريو', 'صافي ربح الممول', 'التغير', 'العائد على الاستثمار', 'العائد السنوي', 'IRR', 'استرداد رأس المال', 'شهر العائد'].map((c, i) => wcH("th", {
     key: i
   }, c)))), wcH("tbody", null, SCEN.map(([l, Q, c], i) => wcH("tr", {
     key: i,
@@ -9163,7 +9323,9 @@ const ExecDashboard2 = ({
     className: Q.funderNet < P.funderNet - 0.5 ? 'neg' : ''
   }, i === 0 ? '—' : Math.abs(Q.funderNet - P.funderNet) < 0.5 ? 'بدون تغيير' : wcH("bdi", null, formatDisplay((Q.funderNet - P.funderNet) / Math.max(1, P.funderNet) * 100, 1), "%")), wcH("td", null, pc(Q.roi, 1)), wcH("td", {
     className: Q.roiAnnual < P.roiAnnual - 0.05 ? 'neg' : ''
-  }, wcH("b", null, pc(Q.roiAnnual, 1))), wcH("td", null, "الشهر ", lastRec(Q)))))))), wcH("div", {
+  }, wcH("b", null, pc(Q.roiAnnual, 1))), wcH("td", {
+    className: Q.irr < P.irr - 0.05 ? 'neg' : ''
+  }, wcH("b", null, pc(Q.irr, 1))), wcH("td", null, "الشهر ", lastCap(Q)), wcH("td", null, "الشهر ", lastPrf(Q)))))))), wcH("div", {
     className: "wc-db-foot"
   }, "الأرقام بالمليون ريال • المصدر: صفحتا الإيرادات والتكاليف والأرباح وهيكلة رأس المال"));
 };
