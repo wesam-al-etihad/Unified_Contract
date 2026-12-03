@@ -1051,6 +1051,24 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-inv-auto { justify-content: center; background: #F0F9F8 !important; border-color: #CDEBE7 !important; }
 .wc-inv-auto b { flex: 1; text-align: center; font-size: 1.05rem; font-weight: 900; color: #1F6B6B; padding: .45rem 0; }
 .wc-inv-grid + .wc-inv-map { margin-top: 1rem; }
+.wc-inv-shares { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: .7rem; margin: .2rem 0 .8rem; }
+.wc-inv-shares > div { border-radius: 1rem; padding: .7rem .9rem; border: 1px solid #E6EDF5; background: #fff; }
+.wc-inv-shares > div.in { background: linear-gradient(150deg, #163A5F, #0E2742); border: 0; }
+.wc-inv-shares > div.in small { color: #E9D9B0; }
+.wc-inv-shares > div.in .wc-pd-money { margin-top: .35rem; background: #fff; }
+.wc-inv-shares small { display: block; font-size: 11.5px; font-weight: 900; color: #64748b; }
+.wc-inv-shares b { display: block; font-size: 1.35rem; font-weight: 900; color: #0E2742; margin: .1rem 0; }
+.wc-inv-shares b em { font-style: normal; font-size: 12px; color: #64748b; }
+.wc-inv-shares span { font-size: 11px; font-weight: 800; color: #94a3b8; }
+.wc-inv-shares .ok { background: #F0FDF4; border-color: #BBF7D0; } .wc-inv-shares .ok b { color: #15803D; }
+.wc-inv-shares .warn { background: #FFF7ED; border-color: #FED7AA; } .wc-inv-shares .warn b, .wc-inv-shares .warn span { color: #C2410C; }
+.wc-inv-shr { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-top: .45rem; }
+.wc-inv-shr > div { background: #F4F7FB; border-radius: .8rem; padding: .4rem .6rem; text-align: center; }
+.wc-inv-shr > div.p { background: #F0F9F8; }
+.wc-inv-shr small { display: block; font-size: 10.5px; font-weight: 900; color: #64748b; }
+.wc-inv-shr b { font-size: 1.1rem; font-weight: 900; color: #0E2742; } .wc-inv-shr .p b { color: #1F6B6B; }
+.wc-inv-shr span { display: block; font-size: 10px; font-weight: 800; color: #94a3b8; }
+@media (max-width: 900px) { .wc-inv-shares { grid-template-columns: 1fr; } }
 .wc-inv-map-tools { display: inline-flex; align-items: center; gap: .5rem; }
 .wc-inv-mtx th small { display: block; font-size: 10px; font-weight: 800; color: #94a3b8; }
 .wc-inv-mtx tbody td.in, .wc-inv-mtx.edit tbody td.in { padding: 0; min-width: 104px; background: transparent !important; box-shadow: none !important; border: 0 !important; transform: none !important; cursor: default !important; }
@@ -1091,6 +1109,7 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 .wc-inv-dt thead th { background: linear-gradient(150deg, #163A5F, #0E2742); color: #fff; font-size: 12.5px; font-weight: 900; padding: .95rem .8rem; text-align: center; white-space: nowrap; }
 .wc-inv-dt thead th:first-child { text-align: right; padding-right: 1.1rem; }
 .wc-inv-dt thead th:nth-child(4) { background: #1F4F7A; } .wc-inv-dt thead th:nth-child(5) { background: #7A5E22; }
+.wc-inv-dt.sh thead th:nth-child(4) { background: linear-gradient(150deg, #163A5F, #0E2742); } .wc-inv-dt.sh thead th:nth-child(5) { background: #1F4F7A; } .wc-inv-dt.sh thead th:nth-child(6) { background: #7A5E22; }
 .wc-inv-dt tbody td { padding: .95rem .8rem; text-align: center; border-bottom: 1px solid #EEF2F7; font-weight: 800; color: #0E2742; white-space: nowrap; vertical-align: middle; }
 .wc-inv-dt tbody tr:nth-child(even) td { background: #FAFBFD; }
 .wc-inv-dt tbody tr:hover td { background: #F3F7FB; }
@@ -1531,6 +1550,43 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 @keyframes wcCvUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @media (max-height: 760px) { .wc-cv-figs { margin: 1rem 0 1.2rem; } .wc-cv-logo { margin-bottom: 1rem; } }
 
+/* ===== طباعة الداشبورد (A4 أفقي) ===== */
+.wc-print-head, .wc-print-foot { display: none; }
+@media print {
+  @page { size: A4 landscape; margin: 9mm 9mm 10mm; }
+  html, body, #root { background: #fff !important; height: auto !important; overflow: visible !important; }
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; animation: none !important; transition: none !important; }
+  aside, main > header, .wc-cv, .wc-pin-back, .wc-head-actions { display: none !important; }
+  .h-screen, .overflow-hidden, .main-scroll, main, .flex-1 { height: auto !important; max-height: none !important; overflow: visible !important; }
+  .main-scroll { padding: 0 !important; }
+  .wc-db { zoom: .68; gap: 1rem !important; }
+  .wc-print-head { display: flex !important; align-items: center; gap: 1.2rem; padding: 0 0 .8rem; margin-bottom: .2rem; border-bottom: 3px solid #163A5F; position: relative; }
+  .wc-print-head::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 30%; height: 3px; background: #C9A24A; }
+  .wc-print-head img { height: 46px; width: auto; }
+  .wc-print-head > div:nth-child(2) { flex: 1; }
+  .wc-print-head b { display: block; font-size: 17px; font-weight: 900; color: #0E2742; }
+  .wc-print-head span { font-size: 12px; font-weight: 800; color: #64748b; }
+  .wc-print-date { text-align: left; }
+  .wc-print-date small { display: block; font-size: 10.5px; font-weight: 800; color: #94a3b8; }
+  .wc-print-date b { font-size: 13px !important; }
+  .wc-print-foot { display: flex !important; justify-content: space-between; gap: 1rem; border-top: 1.5px solid #E2E8F0; padding-top: .5rem; margin-top: .4rem; font-size: 11px; font-weight: 800; color: #94a3b8; }
+  .wc-db-foot { display: none !important; }
+  .wc-db-hero { box-shadow: none !important; break-inside: avoid; }
+  .wc-db-period button:not(.active) { display: none !important; }
+  .wc-db-card, .wc-db-rk, .wc-db-rk-sum, .wc-db-rk-k, .wc-inv-dt-wrap, .wc-db-stats > *, .wc-db-hero-figs > *, canvas { break-inside: avoid; page-break-inside: avoid; }
+  .wc-db-card, .wc-db-rk, .wc-db-rk-k, .wc-inv-dt-wrap { box-shadow: none !important; }
+  .wc-inv-dt tr { break-inside: avoid; }
+  .wc-db-sec { break-after: avoid; page-break-after: avoid; }
+  /* الحفاظ على تخطيط سطح المكتب عند الطباعة */
+  .wc-db-hero-body { grid-template-columns: 1fr 1.15fr !important; }
+  .wc-db-grid-a { grid-template-columns: 1.25fr 1fr !important; }
+  .wc-db-grid-a.wc-db-inv { grid-template-columns: minmax(0, 1fr) !important; }
+  .wc-db-grid-b { grid-template-columns: 1fr 1.15fr !important; }
+  .wc-db-stats { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+  .wc-db-rk-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .wc-db-risk-top { grid-template-columns: 1.3fr 1fr 1fr 1fr !important; }
+  .wc-db-rings { grid-template-columns: repeat(3, 1fr) !important; }
+}
 /* ===== قفل الصفحات ===== */
 .wc-admin-nav { display: flex; flex-direction: column; gap: .5rem; margin-top: .4rem; animation: wcAdminIn .3s ease-out; }
 @keyframes wcAdminIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
@@ -7197,14 +7253,24 @@ const WC_INV_MODES = [['pro', 'بالتناسب في كل شهر']];
 // حساب حصة وعائد كل مستثمر من دفعات التمويل الشهرية
 // pro: كل مستثمر بحصته في كل شهر • custom: يُكتب مبلغ كل مستثمر في كل شهر (وإن لم يُكتب يُحسب بحصته)
 const wcInvCalc = (P, trAll, rr) => {
-  const list = (Array.isArray(P.investors) && P.investors.length ? P.investors : WC_INV_DEF).map((v, i) => ({
-    name: String(v && v.name || `المستثمر ${i + 1}`),
-    pct: Math.max(0, safeNum(v && v.pct)),
-    amounts: v && Array.isArray(v.amounts) ? v.amounts.map(x => Math.max(0, safeNum(x))) : null
-  }));
+  // الأسهم: عدد الأسهم الكلية = التمويل المطلوب ÷ قيمة السهم، وحصة المستثمر = أسهمه ÷ الأسهم الكلية
+  const fTot = trAll.reduce((a, t) => a + t.amt, 0);
+  const shareValue = Math.max(1, safeNum(P.shareValue) || 50000);
+  const totalShares = Math.max(1, Math.round(fTot / shareValue));
+  const list = (Array.isArray(P.investors) && P.investors.length ? P.investors : WC_INV_DEF).map((v, i) => {
+    const invest = v && v.invest !== undefined && v.invest !== null ? Math.max(0, safeNum(v.invest)) : Math.round(Math.max(0, safeNum(v && v.pct)) / 100 * totalShares) * shareValue;
+    const shares = invest / shareValue;
+    return {
+      name: String(v && v.name || `المستثمر ${i + 1}`),
+      invest,
+      shares,
+      pct: shares / totalShares * 100,
+      amounts: v && Array.isArray(v.amounts) ? v.amounts.map(x => Math.max(0, safeNum(x))) : null
+    };
+  });
   const mode = 'pro'; // طريقة واحدة: كل مستثمر يدخل بحصته في كل دفعة
   const pSum = list.reduce((a, v) => a + v.pct, 0);
-  const fTot = trAll.reduce((a, t) => a + t.amt, 0);
+  const sharesSum = list.reduce((a, v) => a + v.shares, 0);
   const den = Math.max(pSum, 100);
   let acc = 0;
   const bounds = list.map(v => {
@@ -7242,6 +7308,9 @@ const wcInvCalc = (P, trAll, rr) => {
     mode,
     pSum,
     fTot,
+    shareValue,
+    totalShares,
+    sharesSum,
     covered,
     months,
     monthsOk: months.filter(x => Math.abs(x.amt - x.got) < 1).length,
@@ -7256,6 +7325,8 @@ const wcInvCalc = (P, trAll, rr) => {
         i,
         name: v.name,
         pct: v.pct,
+        invest: v.invest,
+        shares: v.shares,
         amounts: v.amounts,
         parts: parts[i],
         color: WC_INV_COLORS[i % WC_INV_COLORS.length],
@@ -7660,7 +7731,7 @@ const WcInvPortfolio = ({
   const cust = I.mode === 'custom';
   const cur = () => I.list.map(v => ({
     name: v.name,
-    pct: v.pct,
+    invest: v.invest,
     ...(v.amounts ? {
       amounts: v.amounts
     } : {})
@@ -7674,7 +7745,7 @@ const WcInvPortfolio = ({
   const add = () => set(() => ({
     investors: [...cur(), {
       name: `المستثمر ${I.list.length + 1}`,
-      pct: cust ? 10 : Math.max(0, 100 - I.pSum)
+      invest: Math.max(0, Math.round(I.totalShares - I.sharesSum)) * I.shareValue
     }]
   }));
   const del = i => set(() => ({
@@ -7815,7 +7886,19 @@ const WcInvPortfolio = ({
     className: "w-4 h-4"
   }))), h("div", {
     className: "wc-inv-in"
-  }, h("label", null, cust ? 'الحصة من التمويل (تلقائياً من خريطة التمويل)' : 'الحصة من التمويل'), cust ? h("div", {
+  }, h("label", null, "مبلغ تمويل المستثمر"), h("div", {
+    className: "wc-pd-money"
+  }, h(SmartNumericInput, {
+    value: v.invest,
+    onChange: x => upd(v.i, {
+      invest: Math.max(0, safeNum(x))
+    }),
+    className: "wc-in-input"
+  }), h("span", null, "ريال")), h("div", {
+    className: "wc-inv-shr"
+  }, h("div", null, h("small", null, "عدد الأسهم"), h("b", null, formatDisplay(v.shares, Number.isInteger(Math.round(v.shares * 100) / 100) ? 0 : 1)), h("span", null, "سهم")), h("div", {
+    className: "p"
+  }, h("small", null, "الحصة (تلقائياً)"), h("b", null, pc(v.pct, 1)), h("span", null, formatDisplay(v.shares, 0), " ÷ ", I.totalShares))), false && h("div", null, cust ? h("div", {
     className: "wc-pd-money wc-pd-pctin wc-inv-auto"
   }, h("b", null, formatDisplay(I.covered > 0 ? v.amount / I.covered * 100 : 0, 2)), h("span", null, "%")) : h("div", {
     className: "wc-pd-money wc-pd-pctin"
@@ -7826,7 +7909,7 @@ const WcInvPortfolio = ({
     }),
     className: "wc-in-input",
     decimals: 2
-  }), h("span", null, "%"))), h("div", {
+  }), h("span", null, "%")))), h("div", {
     className: "wc-inv-amt"
   }, h("small", null, "مبلغ المساهمة", !cust && h(React.Fragment, null, " • ", pc(I.fTot > 0 ? v.amount / I.fTot * 100 : 0, 1), " من التمويل")), h("b", null, fd(v.amount)), h("span", null, "ريال")), h("div", {
     className: "wc-inv-rows"
@@ -7859,6 +7942,20 @@ const WcInvPortfolio = ({
     name: "plus",
     className: "w-4 h-4"
   }), "إضافة مستثمر"))), h("div", {
+    className: "wc-inv-shares"
+  }, h("div", {
+    className: "in"
+  }, h("small", null, "قيمة السهم"), h("div", {
+    className: "wc-pd-money"
+  }, h(SmartNumericInput, {
+    value: I.shareValue,
+    onChange: x => set({
+      shareValue: Math.max(1, safeNum(x))
+    }),
+    className: "wc-in-input"
+  }), h("span", null, "ريال"))), h("div", null, h("small", null, "عدد الأسهم الكلية"), h("b", null, fd(I.totalShares), " ", h("em", null, "سهم")), h("span", null, fd(R.extFSum), " ÷ ", fd(I.shareValue))), h("div", {
+    className: Math.abs(I.sharesSum - I.totalShares) < 0.01 ? 'ok' : 'warn'
+  }, h("small", null, "الأسهم المكتتبة"), h("b", null, formatDisplay(I.sharesSum, 0), " / ", fd(I.totalShares)), h("span", null, Math.abs(I.sharesSum - I.totalShares) < 0.01 ? 'كل الأسهم مغطاة' : I.sharesSum < I.totalShares ? `متبقي ${formatDisplay(I.totalShares - I.sharesSum, 0)} سهم = ${fd((I.totalShares - I.sharesSum) * I.shareValue)} ريال` : `زيادة ${formatDisplay(I.sharesSum - I.totalShares, 0)} سهم`))), h("div", {
     className: "wc-inv-sum"
   }, h("div", null, h("small", null, "التمويل المطلوب"), h("b", null, fd(R.extFSum)), h("span", null, "ريال")), h("div", null, h("small", null, "عدد المستثمرين"), h("b", null, I.list.length), h("span", null, "مستثمر")), h("div", {
     className: "f"
@@ -9017,6 +9114,13 @@ const ExecDashboard2 = ({
   return wcH("div", {
     className: "wc-db fade-in"
   }, wcH("div", {
+    className: "wc-print-head"
+  }, wcH("img", {
+    src: window.WC_LOGO,
+    alt: "وسام الاتحاد"
+  }), wcH("div", null, wcH("b", null, "الداشبورد المالي — النموذج المالي للعقد الموحد"), wcH("span", null, "عقدا الطائف والأحساء • إنتاجية ", period, " أشهر • سيناريو التحصيل: ", P.scenario === 'opt' ? `متفائل (${P.optM} شهراً)` : `متشائم (${P.pesM} شهراً)`)), wcH("div", {
+    className: "wc-print-date"
+  }, wcH("b", null, today))), wcH("div", {
     className: "wc-db-hero"
   }, wcH("div", {
     className: "wc-db-hero-top"
@@ -9186,11 +9290,11 @@ const ExecDashboard2 = ({
     }
   }))), sec("٣", "محفظة المستثمرين", `حصة كل مستثمر من تمويل إنتاجية ${period} شهر وصافي ربحه وعائده — كما في صفحة هيكلة رأس المال`), wcH("div", {
     className: "wc-db-grid-a wc-db-inv"
-  }, card('العائد لكل مستثمر', 'كل مستثمر يموّل بحصته • يُسترد رأس المال أولاً حسب الحصص ثم الأرباح بعد سداد كل رأس المال', wcH("div", {
+  }, card('العائد لكل مستثمر', `قيمة السهم ${fd(P.inv.shareValue)} ريال • عدد الأسهم الكلية ${P.inv.totalShares} سهم • يُسترد رأس المال أولاً حسب الحصص ثم الأرباح بعد سداد كل رأس المال`, wcH("div", {
     className: "wc-inv-dt-wrap"
   }, wcH("table", {
-    className: "wc-inv-dt"
-  }, wcH("thead", null, wcH("tr", null, ['المستثمر', 'مبلغ المساهمة', 'دخول رأس المال', 'استرداد رأس المال', 'العائد', 'صافي الربح', 'العائد على الاستثمار', 'العائد السنوي', 'IRR'].map((c, i) => wcH("th", {
+    className: "wc-inv-dt sh"
+  }, wcH("thead", null, wcH("tr", null, ['المستثمر', 'مبلغ المساهمة', 'عدد الأسهم', 'دخول رأس المال', 'استرداد رأس المال', 'العائد', 'صافي الربح', 'العائد على الاستثمار', 'العائد السنوي', 'IRR'].map((c, i) => wcH("th", {
     key: i
   }, c)))), wcH("tbody", null, P.inv.list.map(v => wcH("tr", {
     key: v.i
@@ -9203,7 +9307,9 @@ const ExecDashboard2 = ({
     }
   }, v.i + 1), wcH("div", null, wcH("b", null, v.name), wcH("small", null, "الحصة ", pc(P.inv.covered > 0 ? v.amount / P.inv.covered * 100 : 0, 1), P.invSplit === 'time' ? ` • النِّمَر ${formatDisplay(v.nimar / 1e6, 1)} م` : ''))), wcH("td", null, wcH("b", {
     className: "amt"
-  }, fd(v.amount)), wcH("small", null, "ريال")), wcH("td", {
+  }, fd(v.amount)), wcH("small", null, "ريال")), wcH("td", null, wcH("b", {
+    className: "amt"
+  }, formatDisplay(v.shares, 0)), wcH("small", null, "من ", P.inv.totalShares, " سهم")), wcH("td", {
     className: "ent"
   }, wcInvEntryTxt(v, P.inv.months)), wcH("td", null, v.capTo ? wcH(React.Fragment, null, wcH("span", {
     className: "pill cap"
@@ -9215,7 +9321,7 @@ const ExecDashboard2 = ({
     className: "yr"
   }, pc(v.annual, 1))), wcH("td", null, wcH("b", {
     className: "irr"
-  }, pc(v.irr, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1))), wcH("td", null, wcH("b", null, pc(P.irr, 1)))))))), card('العائد السنوي لكل مبلغ تمويل', 'من شهر الدفع حتى استرداد رأس المال ثم استلام العائد', wcH("div", {
+  }, pc(v.irr, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, wcH("b", null, formatDisplay(P.inv.sharesSum, 0), " / ", P.inv.totalShares)), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1))), wcH("td", null, wcH("b", null, pc(P.irr, 1)))))))), card('العائد السنوي لكل مبلغ تمويل', 'من شهر الدفع حتى استرداد رأس المال ثم استلام العائد', wcH("div", {
     className: "wc-inv-dt-wrap"
   }, wcH("table", {
     className: "wc-inv-dt"
@@ -9407,6 +9513,8 @@ const ExecDashboard2 = ({
   }, wcH("b", null, pc(Q.roiAnnual, 1))), wcH("td", {
     className: Q.irr < P.irr - 0.05 ? 'neg' : ''
   }, wcH("b", null, pc(Q.irr, 1))), wcH("td", null, "الشهر ", lastCap(Q)), wcH("td", null, "الشهر ", lastPrf(Q)))))))), wcH("div", {
+    className: "wc-print-foot"
+  }, wcH("span", null, "شركة وسام الاتحاد • النموذج المالي للعقد الموحد (الطائف والأحساء)"), wcH("span", null, "الأرقام بالريال السعودي ما لم يُذكر خلاف ذلك • ", today)), wcH("div", {
     className: "wc-db-foot"
   }, "الأرقام بالمليون ريال • المصدر: صفحتا الإيرادات والتكاليف والأرباح وهيكلة رأس المال"));
 };
@@ -12140,6 +12248,14 @@ const App = () => {
   });
   // قفل الصفحات: كل صفحة محمية تطلب الرقم السري في كل مرة يُنتقل إليها (ولا يفتح رقمُ صفحةٍ الصفحةَ الأخرى)
   const [pinAsk, setPinAsk] = useState(null);
+  useEffect(() => {
+    const done = () => {
+      document.body.classList.remove('wc-printing');
+      setTimeout(() => window.dispatchEvent(new Event('resize')), 50);
+    };
+    window.addEventListener('afterprint', done);
+    return () => window.removeEventListener('afterprint', done);
+  }, []);
   // الصفحات المحمية مخفية من القائمة، وتظهر بالضغط على الشعار أعلى القائمة
   const [showAdmin, setShowAdmin] = useState(false);
   useEffect(() => {
@@ -13956,6 +14072,20 @@ const App = () => {
     name: sharing ? "loader-2" : linkCopied ? "check" : "link-2",
     className: sharing ? "w-4 h-4 wc-spin" : "w-4 h-4"
   }), wcH("span", null, sharing ? "جاري الإنشاء…" : linkCopied ? "تم نسخ الرابط" : "نسخ رابط البيانات")), wcH("button", {
+    className: "wc-share-trigger wc-print-btn",
+    onClick: () => {
+      if (currentPage !== 'dashboard') setCurrentPage('dashboard');
+      document.body.classList.add('wc-printing');
+      window.dispatchEvent(new Event('resize'));
+      setTimeout(() => {
+        window.print();
+      }, currentPage !== 'dashboard' ? 900 : 350);
+    },
+    title: "طباعة الداشبورد المالي على ورق A4"
+  }, wcH(Icon, {
+    name: "printer",
+    className: "w-4 h-4"
+  }), wcH("span", null, "طباعة الداشبورد")), wcH("button", {
     className: fileDone ? "wc-share-trigger done" : "wc-share-trigger",
     onClick: downloadFile,
     title: "تنزيل نسخة من الملف تحتوي على البيانات المحفوظة"
