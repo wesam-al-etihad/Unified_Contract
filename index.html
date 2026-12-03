@@ -1532,6 +1532,10 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 @media (max-height: 760px) { .wc-cv-figs { margin: 1rem 0 1.2rem; } .wc-cv-logo { margin-bottom: 1rem; } }
 
 /* ===== قفل الصفحات ===== */
+.wc-admin-nav { display: flex; flex-direction: column; gap: .5rem; margin-top: .4rem; animation: wcAdminIn .3s ease-out; }
+@keyframes wcAdminIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.wc-admin-sep { display: flex; align-items: center; gap: .4rem; font-size: 11px; font-weight: 900; color: #94a3b8; padding: .5rem .6rem .1rem; border-top: 1px dashed #E2E8F0; }
+
 .wc-nav-lock { margin-right: auto; opacity: .55; display: inline-flex; }
 .wc-nav-lock svg, svg.wc-nav-lock { width: 15px !important; height: 15px !important; }
 .wc-nav-lock.open { opacity: .35; }
@@ -10120,8 +10124,7 @@ class ErrorBoundary extends React.Component {
 function Logo() {
   return /*#__PURE__*/React.createElement("div", {
     className: "flex flex-col items-center gap-4 py-2 text-center wc-logo-btn",
-    title: "صفحة الغلاف",
-    onClick: () => window.dispatchEvent(new Event('wc-cover'))
+    onClick: () => window.dispatchEvent(new Event('wc-admin-toggle'))
   }, /*#__PURE__*/React.createElement("img", {
     src: window.WC_LOGO,
     alt: "وسام الاتحاد - Wesam Al-Etihad",
@@ -12137,6 +12140,18 @@ const App = () => {
   });
   // قفل الصفحات: كل صفحة محمية تطلب الرقم السري في كل مرة يُنتقل إليها (ولا يفتح رقمُ صفحةٍ الصفحةَ الأخرى)
   const [pinAsk, setPinAsk] = useState(null);
+  // الصفحات المحمية مخفية من القائمة، وتظهر بالضغط على الشعار أعلى القائمة
+  const [showAdmin, setShowAdmin] = useState(false);
+  useEffect(() => {
+    const h = () => setShowAdmin(v => {
+      if (v && WC_LOCKED_PAGES.includes(currentPageRef.current)) setCurrentPage('dashboard');
+      return !v;
+    });
+    window.addEventListener('wc-admin-toggle', h);
+    return () => window.removeEventListener('wc-admin-toggle', h);
+  }, []);
+  const currentPageRef = useRef(currentPage);
+  currentPageRef.current = currentPage;
   const goPage = id => {
     if (id === currentPage) return;
     if (WC_LOCKED_PAGES.includes(id)) setPinAsk({
@@ -13895,7 +13910,14 @@ const App = () => {
     id: "financing",
     label: "نموذج التمويل",
     iconName: "file-text"
-  }), /*#__PURE__*/React.createElement(SidebarItem, {
+  }), (showAdmin || WC_LOCKED_PAGES.includes(currentPage)) && wcH("div", {
+    className: "wc-admin-nav"
+  }, wcH("div", {
+    className: "wc-admin-sep"
+  }, wcH(Icon, {
+    name: "shield",
+    className: "w-3.5 h-3.5"
+  }), "صفحات محمية"), /*#__PURE__*/React.createElement(SidebarItem, {
     id: "revenue",
     label: "الإيرادات والتكاليف والأرباح",
     iconName: "receipt"
@@ -13903,7 +13925,7 @@ const App = () => {
     id: "capital",
     label: "هيكلة رأس المال",
     iconName: "pie-chart"
-  }))), pinAsk && wcH(WcPinModal, {
+  })))), pinAsk && wcH(WcPinModal, {
     mode: pinAsk.mode,
     onClose: () => setPinAsk(null),
     onOk: () => {
