@@ -1550,6 +1550,133 @@ aside.bg-white { border-left: 4px solid var(--wc-maroon) !important; }
 @keyframes wcCvUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @media (max-height: 760px) { .wc-cv-figs { margin: 1rem 0 1.2rem; } .wc-cv-logo { margin-bottom: 1rem; } }
 
+/* ===== أشكال Power BI ===== */
+.wc-db-tm { position: relative; height: 330px; border-radius: 14px; overflow: hidden; background: #fff; }
+.wc-db-tm .cell { position: absolute; box-sizing: border-box; border: 2px solid #fff; border-radius: 10px; padding: .55rem .65rem; color: #fff; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: .15rem; transition: filter .2s; }
+.wc-db-tm .cell:hover { filter: brightness(1.12); }
+.wc-db-tm .cell b { font-size: 13px; font-weight: 900; line-height: 1.3; }
+.wc-db-tm .cell span { font-size: 12px; font-weight: 800; opacity: .88; direction: rtl; }
+.wc-db-tm .cell.sm b { font-size: 11px; } .wc-db-tm .cell.sm span { font-size: 10.5px; }
+.wc-db-tm .cell em { font-style: normal; font-size: 10.5px; font-weight: 700; opacity: .8; line-height: 1.5; }
+.wc-db-tm .cell.xs { padding: .3rem; } .wc-db-tm .cell.xs b { font-size: 9.5px; } .wc-db-tm .cell.xs span { display: none; }
+.wc-db-grid-a.wc-db-pbi { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+.wc-db-dt { overflow-x: auto; padding: .4rem 0; }
+.wc-db-dt ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; position: relative; }
+.wc-db-dt li { display: flex; align-items: center; position: relative; }
+.wc-db-dt li > ul { padding-inline-start: 30px; }
+.wc-db-dt li > ul::before { content: ""; position: absolute; inset-inline-start: 0; top: 50%; width: 15px; border-top: 2px solid #CBD5E1; }
+.wc-db-dt li > ul > li { padding-block: .18rem; }
+.wc-db-dt li > ul > li::before { content: ""; position: absolute; inset-inline-start: -15px; top: 50%; width: 15px; border-top: 2px solid #CBD5E1; }
+.wc-db-dt li > ul > li::after { content: ""; position: absolute; inset-inline-start: -15px; top: 0; bottom: 0; border-inline-start: 2px solid #CBD5E1; }
+.wc-db-dt li > ul > li:first-child::after { top: 50%; }
+.wc-db-dt li > ul > li:last-child::after { bottom: 50%; }
+.wc-db-dt li > ul > li:only-child::after { display: none; }
+.wc-db-dt .nd { display: flex; gap: .5rem; align-items: stretch; min-width: 165px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: .35rem .6rem; box-shadow: 0 4px 12px -8px rgba(14,39,66,.35); }
+.wc-db-dt .nd > i { width: 5px; border-radius: 4px; flex: none; }
+.wc-db-dt .nd > div { display: flex; flex-direction: column; gap: .1rem; flex: 1; }
+.wc-db-dt .nd b { font-size: 12.5px; font-weight: 900; color: #0E2742; }
+.wc-db-dt .nd span { font-size: 12px; font-weight: 800; color: #334155; display: flex; justify-content: space-between; gap: .6rem; }
+.wc-db-dt .nd em { font-style: normal; color: #64748b; direction: ltr; }
+.wc-db-dt .nd small { font-size: 10.5px; font-weight: 700; color: #94A3B8; }
+.wc-db-dt .nd u { display: block; height: 4px; border-radius: 4px; background: #E8EEF5; overflow: hidden; margin-top: .15rem; text-decoration: none; }
+.wc-db-dt .nd u s { display: block; height: 100%; border-radius: 4px; margin-inline-start: 0; }
+.wc-db-wfd { width: 100%; height: auto; display: block; max-height: 470px; }
+.wc-db-lg { display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; margin-top: .35rem; font-size: 12px; font-weight: 800; color: #334155; }
+.wc-db-lg span { display: inline-flex; align-items: center; gap: .35rem; }
+.wc-db-lg i { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+.wc-db-gauges { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.wc-db-gauge { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .15rem; background: #F8FAFC; border: 1px solid #E8EEF5; border-radius: 14px; padding: .7rem .5rem .8rem; }
+.wc-db-gauge svg { width: 100%; max-width: 200px; height: auto; }
+.wc-db-gauge b { font-size: 13px; font-weight: 900; color: #0E2742; }
+.wc-db-gauge small { font-size: 11.5px; font-weight: 700; color: #64748b; }
+@media (max-width: 1250px) { .wc-db-grid-a.wc-db-pbi { grid-template-columns: 1fr; } .wc-db-gauges { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .wc-db-tm { height: 420px; } }
+@media print { .wc-db-grid-a.wc-db-pbi { grid-template-columns: 1.4fr 1fr !important; } .wc-db-gauges { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; } .wc-db-tm { height: 290px; } .wc-db-tm .cell, .wc-db-gauge, .wc-db-dt .nd { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+/* ===== تصميم الداشبورد الاحترافي (أيقونات) ===== */
+.wc-db-hero { position: relative; overflow: hidden; }
+.wc-db-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 120px; pointer-events: none; opacity: .5; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 70 C 200 20 400 120 600 70 S 1000 20 1200 60 L1200 120 L0 120Z' fill='%23C9A24A' fill-opacity='.10'/%3E%3Cpath d='M0 90 C 250 50 450 125 700 85 S 1050 55 1200 85 L1200 120 L0 120Z' fill='%232E8B8B' fill-opacity='.14'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
+.wc-db-hero > * { position: relative; z-index: 1; }
+.wc-db-kicker { display: inline-flex !important; align-items: center; gap: .4rem; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: .28rem .75rem; }
+.wc-db-kicker .kic svg { width: 15px; height: 15px; color: #E2C276; display: block; }
+.wc-db-hero-figs > div { position: relative; padding-inline-end: 4.2rem; }
+.wc-db-hero-figs .fic { position: absolute; inset-inline-end: .9rem; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 14px; display: flex; align-items: center; justify-content: center; background: linear-gradient(150deg, rgba(255,255,255,.22), rgba(255,255,255,.05)); border: 1px solid rgba(255,255,255,.22); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 10px 20px -12px rgba(0,0,0,.6); }
+.wc-db-hero-figs .fic svg { width: 24px; height: 24px; color: #fff; }
+.wc-db-hero-figs .hl .fic { background: linear-gradient(150deg, #3FB5A8, #1F6F6F); border-color: rgba(125,211,199,.6); width: 54px; height: 54px; }
+.wc-db-hero-figs .hl .fic svg { width: 28px; height: 28px; }
+.wc-db-hero-figs .gold .fic { background: linear-gradient(150deg, #F1D48A, #B08A35); border-color: rgba(241,212,138,.7); }
+.wc-db-hero-figs .gold .fic svg { color: #3B2A06; }
+.wc-db-hero-figs .neg .fic { background: linear-gradient(150deg, #F4A58F, #C0563C); }
+.wc-db-sec { margin-top: .9rem; }
+.wc-db-sec > div { flex: none; max-width: 70%; }
+.wc-db-sec > .wc-db-sec-ic { background: linear-gradient(150deg, #F1D48A, #C9A24A); border: 0; }
+.wc-db-sec > .wc-db-sec-ic svg { color: #0E2742; }
+.wc-db-sec-ic { width: 40px; height: 40px; border-radius: 13px; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #E2E8F0; box-shadow: 0 8px 18px -12px rgba(14,39,66,.5); flex: none; }
+.wc-db-sec-ic svg { width: 21px; height: 21px; color: #163A5F; }
+.wc-db-sec-line { flex: 1; height: 3px; border-radius: 3px; align-self: center; background: linear-gradient(90deg, transparent, #C9A24A 35%, #163A5F); opacity: .35; min-width: 2rem; }
+.wc-db-card { position: relative; overflow: hidden; }
+.wc-db-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, #2E8B8B, #163A5F 55%, #C9A24A); opacity: .85; }
+.wc-db-card-h { display: flex; align-items: center; gap: .7rem; }
+.wc-db-card-h > div { min-width: 0; }
+.wc-db-card-ic { width: 42px; height: 42px; border-radius: 13px; display: flex; align-items: center; justify-content: center; flex: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 10px 18px -12px rgba(14,39,66,.7); }
+.wc-db-card-ic svg { width: 22px; height: 22px; color: #fff; }
+.wc-db-card-ic.navy { background: linear-gradient(150deg, #2B5583, #0E2742); }
+.wc-db-card-ic.teal { background: linear-gradient(150deg, #3FB5A8, #1F6F6F); }
+.wc-db-card-ic.gold { background: linear-gradient(150deg, #E9C878, #B08A35); }
+.wc-db-card-ic.red { background: linear-gradient(150deg, #F08C72, #B9472E); }
+.wc-db-stat { display: grid !important; grid-template-columns: auto 1fr; column-gap: .8rem; row-gap: .05rem; align-items: center; padding: 1rem 1rem .95rem; box-shadow: 0 14px 30px -26px rgba(14,39,66,.6); }
+.wc-db-stat > span, .wc-db-stat > b, .wc-db-stat > small { grid-column: 2; }
+.wc-db-stat-ic { grid-column: 1; grid-row: 1 / span 3; width: 54px; height: 54px; border-radius: 16px; display: flex; align-items: center; justify-content: center; background: linear-gradient(150deg, #94A3B8, #475569); box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 12px 22px -12px rgba(14,39,66,.65); }
+.wc-db-stat .wc-db-stat-ic svg { width: 27px; height: 27px; color: #fff !important; margin: 0; }
+.wc-db-stat.navy .wc-db-stat-ic { background: linear-gradient(150deg, #2B5583, #0E2742); }
+.wc-db-stat:not(.navy):not(.gold):not(.teal):not(.f) .wc-db-stat-ic { background: linear-gradient(150deg, #6F8FB5, #2B4C74); }
+.wc-db-stat.f .wc-db-stat-ic { background: linear-gradient(150deg, #E9C878, #B08A35); }
+.wc-db-stat.teal .wc-db-stat-ic { background: linear-gradient(150deg, #3FB5A8, #1F6F6F); }
+.wc-db-stat.gold .wc-db-stat-ic { background: linear-gradient(150deg, #F1D48A, #B08A35); }
+.wc-db-stat.gold .wc-db-stat-ic svg { color: #3B2A06 !important; }
+@media (max-width: 1500px) { .wc-db-stat { grid-template-columns: 1fr; } .wc-db-stat > span, .wc-db-stat > b, .wc-db-stat > small { grid-column: 1; } .wc-db-stat-ic { grid-row: auto; width: 46px; height: 46px; margin-bottom: .35rem; } }
+@media (max-width: 640px) { .wc-db-sec > div { max-width: none; flex: 1; } .wc-db-sec-line { display: none; } .wc-db-hero-figs > div { padding-inline-end: 1rem; } .wc-db-hero-figs .fic { position: static; transform: none; width: 38px; height: 38px; margin-bottom: .4rem; } }
+@media print { .wc-db-card-ic, .wc-db-stat-ic, .wc-db-sec-ic, .wc-db-hero-figs .fic, .wc-db-card::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .wc-db-hero::after { opacity: .35; } }
+/* ===== القائمة اليمنى المجسمة (إطار خشبي + أزرار بارزة) ===== */
+aside.wc-skeu { position: relative; border: 0; background:
+  repeating-linear-gradient(91deg, rgba(0,0,0,.10) 0 1.5px, transparent 1.5px 7px),
+  repeating-linear-gradient(89deg, rgba(201,162,74,.06) 0 1px, transparent 1px 13px),
+  radial-gradient(ellipse 70% 22% at 30% 20%, rgba(46,139,139,.22), transparent 70%),
+  radial-gradient(ellipse 60% 18% at 70% 70%, rgba(201,162,74,.14), transparent 70%),
+  linear-gradient(90deg, #0A1C30, #1D4570 24%, #13314F 50%, #21507F 76%, #0B1F35);
+  box-shadow: inset 0 0 0 2px #06121F, inset 0 0 22px rgba(0,0,0,.6), -10px 0 30px -12px rgba(0,0,0,.45); }
+aside.wc-skeu > * { margin-inline: 12px; flex-shrink: 0; }
+.wc-skeu .wc-sk-logo { margin-top: 14px; padding: 1.1rem 1rem 1rem; border-radius: 18px; background: linear-gradient(180deg, #FFFFFF, #E6EDF5); border: 1px solid #06121F; box-shadow: inset 0 2px 0 #fff, inset 0 -3px 0 rgba(14,39,66,.15), 0 2px 0 #06121F, 0 10px 18px -8px rgba(0,0,0,.7); }
+.wc-skeu .wc-contract-switch { margin-top: 12px; padding: .7rem .75rem .8rem; border-radius: 16px; background: linear-gradient(180deg, #1B4068, #102C4A); border: 1px solid #06121F; box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 2px 0 #06121F, 0 10px 18px -10px rgba(0,0,0,.8); }
+.wc-skeu .wc-contract-switch-label { color: #B9C8DA; letter-spacing: .02em; }
+.wc-skeu .wc-contract-fixed { background: linear-gradient(180deg, #F3D27E, #C99A3A); color: #2B1B05; border: 1px solid #7A5512; border-radius: 10px; box-shadow: inset 0 1px 0 rgba(255,255,255,.6), inset 0 -2px 0 rgba(0,0,0,.15), 0 3px 6px -2px rgba(0,0,0,.6); text-shadow: 0 1px 0 rgba(255,255,255,.4); }
+.wc-skeu .wc-sk-nav { margin-top: 12px; padding: 2.1rem .65rem .7rem; border-radius: 18px; position: relative; flex: 1 1 auto; min-height: 0; background: linear-gradient(180deg, #0F2A47, #0B2139); border: 1px solid #06121F; box-shadow: inset 0 3px 10px rgba(0,0,0,.55), inset 0 -1px 0 rgba(255,255,255,.05), 0 2px 0 rgba(255,255,255,.1); }
+.wc-sk-plate { position: absolute; top: .55rem; inset-inline-start: .8rem; font-size: 10.5px; font-weight: 900; letter-spacing: .08em; color: #2B1B05; padding: .12rem .6rem; border-radius: 5px; background: linear-gradient(180deg, #F3D27E, #C99A3A); border: 1px solid #7A5512; box-shadow: inset 0 1px 0 rgba(255,255,255,.6), 0 2px 3px rgba(0,0,0,.6); }
+.wc-sk-item { position: relative; color: #D3DEEA !important; background: linear-gradient(180deg, #2A5584, #1D4570 55%, #173A5E) !important; border: 1px solid #08182A !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), inset 0 -2px 0 rgba(0,0,0,.3), 0 3px 0 #071526, 0 7px 12px -6px rgba(0,0,0,.85) !important; transition: transform .15s, box-shadow .15s, color .15s; padding-inline-start: 1.5rem !important; }
+.wc-sk-item::before { content: ""; position: absolute; inset-inline-start: .6rem; top: 22%; bottom: 22%; width: 4px; border-radius: 3px; background: linear-gradient(180deg, #6F8FB5, #3E6189); box-shadow: inset 0 1px 1px rgba(0,0,0,.6); }
+.wc-sk-item:hover { color: #fff !important; transform: translateY(-1px); }
+.wc-sk-item:hover::before { background: linear-gradient(180deg, #F3D27E, #C99A3A); }
+.wc-sk-item:active, .wc-sk-item.on { transform: translateY(2px); color: #F3D27E !important; background: linear-gradient(180deg, #0C223A, #14355A) !important; box-shadow: inset 0 3px 8px rgba(0,0,0,.6), inset 0 -1px 0 rgba(255,255,255,.08), 0 1px 0 #071526 !important; }
+.wc-sk-item.on::before { background: linear-gradient(180deg, #FFB347, #F08A24); box-shadow: 0 0 8px rgba(255,160,60,.85), 0 0 2px #FFD08A; }
+.wc-sk-item svg { filter: drop-shadow(0 1px 0 rgba(0,0,0,.6)); }
+.wc-skeu .wc-admin-sep { color: #9FB3CA; border-top: 1px dashed #2E5480; }
+.wc-skeu .wc-nav-lock { opacity: .7; }
+
+/* ===== الداشبورد الفاتح المجسم ===== */
+main:has(.wc-db) { background: linear-gradient(180deg, #EEF2F7, #E6EBF2) !important; }
+main:has(.wc-db) > header { background: linear-gradient(180deg, #FFFFFF, #F2F5F9) !important; box-shadow: inset 0 -1px 0 #D5DDE8, 0 6px 14px -10px rgba(14,39,66,.4); }
+main:has(.wc-db) .wc-share-trigger { background: linear-gradient(180deg, #FFFFFF, #EDF1F6); border: 1px solid #CBD5E1; box-shadow: inset 0 1px 0 #fff, 0 2px 0 #C3CDD9, 0 6px 10px -6px rgba(14,39,66,.45); transition: transform .12s, box-shadow .12s; }
+main:has(.wc-db) .wc-share-trigger:active { transform: translateY(2px); box-shadow: inset 0 2px 5px rgba(14,39,66,.2); }
+.wc-db-card, .wc-db-stat, .wc-db-risk, .wc-db-rk-k, .wc-db-gauge, .wc-db-ring { background: linear-gradient(180deg, #FFFFFF 0%, #F6F8FB 100%); border: 1px solid #D9E1EB !important; box-shadow: inset 0 1px 0 #FFFFFF, inset 0 -2px 0 rgba(14,39,66,.05), 0 1px 0 #CDD6E2, 0 5px 0 -1px #D3DBE6, 0 18px 28px -18px rgba(14,39,66,.5) !important; }
+.wc-db-card { border-radius: 20px; }
+.wc-db-hero { box-shadow: inset 0 1px 0 rgba(255,255,255,.14), inset 0 -3px 0 rgba(0,0,0,.25), 0 7px 0 -1px #081626, 0 26px 40px -22px rgba(8,22,38,.8) !important; }
+.wc-db-hero-figs > div, .wc-db-ring { box-shadow: inset 0 1px 0 rgba(255,255,255,.14), inset 0 -2px 0 rgba(0,0,0,.25), 0 4px 0 -1px rgba(0,0,0,.35), 0 12px 20px -12px rgba(0,0,0,.6) !important; }
+.wc-db-ring { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.12) !important; }
+.wc-db-rk-sum { box-shadow: inset 0 1px 0 rgba(255,255,255,.16), inset 0 -2px 0 rgba(0,0,0,.25), 0 5px 0 -1px #081626, 0 18px 28px -16px rgba(8,22,38,.7) !important; }
+.wc-db-sec > span { box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 3px 0 #081626, 0 8px 12px -6px rgba(8,22,38,.6); }
+.wc-db-sec > .wc-db-sec-ic { box-shadow: inset 0 1px 0 rgba(255,255,255,.6), inset 0 -2px 0 rgba(0,0,0,.12), 0 3px 0 #9C7A2C, 0 8px 12px -6px rgba(14,39,66,.5); }
+.wc-db-card-ic, .wc-db-stat-ic { box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -3px 0 rgba(0,0,0,.18), 0 3px 0 rgba(14,39,66,.35), 0 10px 16px -8px rgba(14,39,66,.6) !important; }
+.wc-db-card:hover, .wc-db-stat:hover { transform: translateY(-2px); transition: transform .2s; }
+@media print { .wc-db-card, .wc-db-stat, .wc-db-risk, .wc-db-rk-k, .wc-db-rk-sum, .wc-db-gauge, .wc-db-hero, .wc-db-hero-figs > div, .wc-db-ring { box-shadow: none !important; } .wc-db-card, .wc-db-stat, .wc-db-risk, .wc-db-gauge, .wc-db-rk-k { background: #fff !important; } }
 /* ===== طباعة الداشبورد (A4 أفقي) ===== */
 .wc-print-head, .wc-print-foot { display: none; }
 @media print {
@@ -4519,6 +4646,7 @@ const WcChart = ({
   type,
   data,
   options,
+  plugins,
   height = 320
 }) => {
   const ref = useRef(null);
@@ -4541,6 +4669,7 @@ const WcChart = ({
       inst.current = new window.Chart(ref.current.getContext('2d'), {
         type,
         data,
+        plugins: plugins || [],
         options: {
           responsive: true,
           maintainAspectRatio: false,
@@ -8709,7 +8838,7 @@ const ExecDashboard2 = ({
   const M = v => (safeNum(v) / 1e6).toLocaleString('en-US', {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2
-  });
+  }) + 'M';
   const pc = (v, dd = 1) => wcH("bdi", null, formatDisplay(v, dd), "%");
   const today = new Date().toLocaleDateString('ar-SA-u-nu-latn', {
     year: 'numeric',
@@ -8893,7 +9022,7 @@ const ExecDashboard2 = ({
       fontSize: 15,
       fontWeight: 900,
       fill: "#0E2742"
-    }, `الإنتاجية المتوقعة ${M(P.total)} مليون`), bands.map((b, i) => b.h > 0.5 && wcH("g", {
+    }, `الإنتاجية المتوقعة ${M(P.total)}`), bands.map((b, i) => b.h > 0.5 && wcH("g", {
       key: i
     }, wcH("rect", {
       x: dstX,
@@ -8924,7 +9053,7 @@ const ExecDashboard2 = ({
       fontSize: 13,
       fontWeight: 800,
       fill: "#64748b"
-    }, `${M(b.v)} مليون • ${formatDisplay(b.v / T * 100, 1)}%`))));
+    }, `${M(b.v)} • ${formatDisplay(b.v / T * 100, 1)}%`))));
   })();
   const H = P.H;
   const pf = P.rows.map(r => r.extF),
@@ -9059,14 +9188,14 @@ const ExecDashboard2 = ({
     ic: 'trending-up',
     t: 'ارتفاع التكاليف',
     d: 'زيادة الأجور أو المواد أو الإيجارات عن التقدير ترفع التمويل المطلوب وتخفض صافي الربح.',
-    imp: h2 => h2(React.Fragment, null, "زيادة 10% تخفض صافي ربح الممول إلى ", fd(C10.funderNet), " والعائد إلى ", pc(C10.roi, 1), " • يتحمل النموذج زيادة حتى ", pc(costTol, 1), " قبل أن يصبح الربح صفراً"),
+    imp: h2 => h2(React.Fragment, null, "زيادة 10% تخفض صافي ربح الممول إلى ", M(C10.funderNet), " والعائد إلى ", pc(C10.roi, 1), " • يتحمل النموذج زيادة حتى ", pc(costTol, 1), " قبل أن يصبح الربح صفراً"),
     lv: lvl(100 / Math.max(costTol, 0.1), 5, 2.5),
     m: 'عقود توريد بأسعار ثابتة، ومراجعة التكاليف الفعلية شهرياً مقابل الميزانية، واحتياطي طوارئ.'
   }, {
     ic: 'trending-down',
     t: 'انخفاض الإنتاجية',
     d: 'نقص أوامر العمل أو تعطل التنفيذ يخفض الإنتاجية بينما تبقى التكاليف الثابتة قائمة.',
-    imp: h2 => h2(React.Fragment, null, "انخفاض 10% يخفض صافي ربح الممول إلى ", fd(W10.funderNet), " والعائد إلى ", pc(W10.roi, 1), " • يتحمل النموذج انخفاضاً حتى ", pc(prodTol, 1)),
+    imp: h2 => h2(React.Fragment, null, "انخفاض 10% يخفض صافي ربح الممول إلى ", M(W10.funderNet), " والعائد إلى ", pc(W10.roi, 1), " • يتحمل النموذج انخفاضاً حتى ", pc(prodTol, 1)),
     lv: lvl(100 / Math.max(prodTol, 0.1), 6, 3),
     m: 'جدولة أوامر العمل مسبقاً، وربط الصرف بالإنتاجية الفعلية، وتوزيع الفرق على أكثر من منطقة.'
   }, {
@@ -9080,14 +9209,14 @@ const ExecDashboard2 = ({
     ic: 'file-warning',
     t: 'الغرامات والمخاطر التعاقدية',
     d: 'غرامات التأخير أو الجودة والخصومات على المستخلصات تخفض المبلغ المحصل فعلياً.',
-    imp: h2 => h2(React.Fragment, null, "كل 1% خصم من الإنتاجية = ", fd(X.W * 0.01), " ريال تقريباً من صافي الربح"),
+    imp: h2 => h2(React.Fragment, null, "كل 1% خصم من الإنتاجية = ", M(X.W * 0.01), " تقريباً من صافي الربح"),
     lv: ['md', 'متوسط'],
     m: 'خطة جودة وسلامة معتمدة، وتوثيق أسباب التأخير، ومتابعة الملاحظات قبل رفع المستخلص.'
   }, {
     ic: 'hard-hat',
     t: 'التنفيذ والسلامة',
     d: 'حوادث العمل أو تعطل المعدات والسيارات في المواقع توقف فرق التنفيذ وتؤخر الإنتاجية الشهرية.',
-    imp: h2 => h2(React.Fragment, null, "توقف شهر واحد يؤخر نحو ", fd(P.total / P.n), " ريال من الإنتاجية الشهرية"),
+    imp: h2 => h2(React.Fragment, null, "توقف شهر واحد يؤخر نحو ", M(P.total / P.n), " من الإنتاجية الشهرية"),
     lv: ['lo', 'منخفض'],
     m: 'برنامج سلامة وتأمين معتمد، وصيانة وقائية للمعدات، وفرق بديلة جاهزة.'
   }];
@@ -9095,19 +9224,128 @@ const ExecDashboard2 = ({
   const nHi = RISKS.filter(r => r.lv[0] === 'hi').length,
     nMd = RISKS.filter(r => r.lv[0] === 'md').length,
     nLo = RISKS.filter(r => r.lv[0] === 'lo').length;
+  // أيقونات العناوين والبطاقات (تصميم احترافي)
+  const SEC_IC = t => /المخاطر/.test(t) ? 'shield-alert' : /المستثمرين/.test(t) ? 'users' : /رأس المال/.test(t) ? 'landmark' : /مقارنة/.test(t) ? 'scale' : 'chart-column';
+  const CARD_IC = {
+    'من إنتاجية الوسام إلى صافي الربح': ['chart-column', 'navy'],
+    'ملخص هيكل التكاليف': ['pie-chart', 'teal'],
+    'مسار الإنتاجية المتوقعة': ['waves', 'navy'],
+    'التمويل مقابل الفوترة (التحصيل)': ['chart-line', 'teal'],
+    'شجرة تحليل رأس المال': ['network', 'navy'],
+    'شلال التوزيعات': ['hand-coins', 'gold'],
+    'مؤشرات المحفظة': ['gauge', 'gold'],
+    'العائد لكل مستثمر': ['users', 'navy'],
+    'العائد السنوي لكل مبلغ تمويل': ['calendar-days', 'teal'],
+    'توزيع التمويل وصافي الربح': ['banknote', 'gold'],
+    'اختبار الحساسية': ['sliders-horizontal', 'red']
+  };
+  // ===== أشكال مستوحاة من Power BI: Treemap • Decomposition Tree • Waterfall التوزيعات • Gauges =====
+  // شجرة تحليل رأس المال (Decomposition Tree)
+  const dtRoot = Math.max(1, P.total);
+  const dtNode = (l, v, c, sub) => wcH("div", {
+    className: "nd"
+  }, wcH("i", {
+    style: {
+      background: c
+    }
+  }), wcH("div", null, wcH("b", null, l), wcH("span", null, M(v), wcH("em", null, formatDisplay(v / dtRoot * 100, 1), "%")), sub && wcH("small", null, sub), wcH("u", null, wcH("s", {
+    style: {
+      width: `${Math.min(100, Math.max(0, v / dtRoot * 100))}%`,
+      background: c
+    }
+  }))));
+  const dtUncov = Math.max(0, P.extFund - P.inv.covered);
+  const dtLi = (node, kids, key) => wcH("li", {
+    key
+  }, node, kids && kids.length ? wcH("ul", null, kids) : null);
+  const dtree = wcH("div", {
+    className: "wc-db-dt"
+  }, wcH("ul", {
+    className: "root"
+  }, dtLi(dtNode('الإنتاجية المتوقعة', P.total, '#0E2742', `خلال ${wcMonthsTxt(P.n)}`), [dtLi(dtNode('التمويل المطلوب', P.extFund, '#2B5583', `${P.inv.totalShares} سهم × ${fd(P.inv.shareValue)}`), [...P.inv.list.map(v => dtLi(dtNode(v.name, v.amount, v.color), null, 'i' + v.i)), ...(dtUncov > 0.5 ? [dtLi(dtNode('غير مغطى', dtUncov, '#E07A5F'), null, 'u')] : [])], 'f'), dtLi(dtNode('صافي الربح', P.extNet, '#C9A24A', `${formatDisplay(P.total > 0 ? P.extNet / P.total * 100 : 0, 1)}% من الإنتاجية`), [dtLi(dtNode('صافي ربح التمويل الخارجي', Math.max(0, P.funderNet), '#B08A35'), null, 'a'), dtLi(dtNode('صافي ربح وسام الاتحاد', Math.max(0, P.wesExt), '#2E8B8B'), null, 'b')], 'n')], 'r')));
+  // شلال التوزيعات: كل دفعة توزيع = رأس مال ثم أرباح، حتى الإجمالي
+  const wfd = (() => {
+    const ds = P.rows.map((r, i) => ({ ...r, mo: i + 1 })).filter(r => r.dist > 0.5);
+    const tot = ds.reduce((a, r) => a + r.dist, 0);
+    const T = Math.max(1, tot);
+    const n = ds.length + 1;
+    const H2 = 430, t0 = 30, bot = 40, bw = Math.max(30, Math.min(80, (560 - 36) / (n + (n - 1) * .42))), gap = bw * .42, x0 = 18;
+    const w = x0 * 2 + n * bw + (n - 1) * gap;
+    const yy = v => t0 + (1 - v / T) * (H2 - t0 - bot);
+    const xOf = i => w - x0 - (i + 1) * bw - i * gap;
+    let cum = 0;
+    const segs = ds.map(r => {
+      const a = cum;
+      cum += r.dist;
+      return { r, a, parts: [[r.dCap, '#163A5F'], [r.dFun, '#C9A24A'], [r.dWes, '#2E8B8B']] };
+    });
+    return wcH("div", null, wcH("svg", {
+      viewBox: `0 0 ${w} ${H2}`,
+      className: "wc-db-wfd"
+    }, wcH("line", { x1: 4, x2: w - 4, y1: yy(0), y2: yy(0), stroke: "#CBD5E1" }), segs.map((sg, i) => {
+      const x = xOf(i);
+      let b = sg.a;
+      return wcH("g", { key: i }, wcH("line", {
+        x1: xOf(i + 1) + bw, x2: x, y1: yy(sg.a + sg.r.dist), y2: yy(sg.a + sg.r.dist), stroke: "#94A3B8", strokeDasharray: "3 3"
+      }), sg.parts.map(([v, c], j) => {
+        if (v <= 0.5) return null;
+        const y1 = yy(b + v), y2 = yy(b);
+        b += v;
+        return wcH("rect", { key: j, x, y: y1, width: bw, height: Math.max(1.5, y2 - y1), rx: 4, fill: c });
+      }), wcH("text", { x: x + bw / 2, y: yy(sg.a + sg.r.dist) - 7, textAnchor: "middle", fontSize: 12.5, fontWeight: 900, fill: "#0E2742", direction: "ltr" }, M(sg.r.dist)), wcH("text", { x: x + bw / 2, y: H2 - 20, textAnchor: "middle", fontSize: 12, fontWeight: 800, fill: "#475569" }, `الشهر ${sg.r.mo}`));
+    }), (() => {
+      const x = xOf(ds.length);
+      const cap = ds.reduce((a, r) => a + r.dCap, 0), fu = ds.reduce((a, r) => a + r.dFun, 0), we = ds.reduce((a, r) => a + r.dWes, 0);
+      let b = 0;
+      return wcH("g", null, [[cap, '#163A5F'], [fu, '#C9A24A'], [we, '#2E8B8B']].map(([v, c], j) => {
+        if (v <= 0.5) return null;
+        const y1 = yy(b + v), y2 = yy(b);
+        b += v;
+        return wcH("rect", { key: j, x, y: y1, width: bw, height: Math.max(1.5, y2 - y1), rx: 4, fill: c, opacity: .92 });
+      }), wcH("rect", { x: x - 2, y: yy(tot) - 2, width: bw + 4, height: yy(0) - yy(tot) + 4, rx: 6, fill: "none", stroke: "#0E2742", strokeWidth: 1.5 }), wcH("text", { x: x + bw / 2, y: yy(tot) - 9, textAnchor: "middle", fontSize: 13, fontWeight: 900, fill: "#0E2742", direction: "ltr" }, M(tot)), wcH("text", { x: x + bw / 2, y: H2 - 20, textAnchor: "middle", fontSize: 12, fontWeight: 900, fill: "#0E2742" }, "الإجمالي"));
+    })()), wcH("div", {
+      className: "wc-db-lg"
+    }, [['استرداد رأس المال', '#163A5F'], ['ربح التمويل الخارجي', '#C9A24A'], ['ربح وسام الاتحاد', '#2E8B8B']].map(([l, c]) => wcH("span", { key: l }, wcH("i", { style: { background: c } }), l))));
+  })();
+  // مقاييس نصف دائرية (Gauge)
+  const gauge = (label, val, max, c, valTxt, sub) => {
+    const f = Math.max(0, Math.min(1, safeNum(val) / Math.max(max, 1e-9)));
+    const r = 70, cx = 90, cy = 88, C2 = Math.PI * r;
+    const arc = `M ${cx - r} ${cy} A ${r} ${r} 0 0 1 ${cx + r} ${cy}`;
+    return wcH("div", {
+      className: "wc-db-gauge"
+    }, wcH("svg", {
+      viewBox: "0 0 180 104"
+    }, wcH("path", { d: arc, fill: "none", stroke: "#E8EEF5", strokeWidth: 16, strokeLinecap: "round" }), wcH("path", { d: arc, fill: "none", stroke: c, strokeWidth: 16, strokeLinecap: "round", strokeDasharray: `${C2 * f} ${C2}`, style: { transition: 'stroke-dasharray .8s ease' } }), wcH("text", { x: cx, y: cy - 14, textAnchor: "middle", fontSize: 24, fontWeight: 900, fill: "#0E2742", direction: "ltr" }, valTxt), wcH("text", { x: cx - r, y: cy + 15, textAnchor: "middle", fontSize: 10, fontWeight: 800, fill: "#94A3B8" }, "0"), wcH("text", { x: cx + r, y: cy + 15, textAnchor: "middle", fontSize: 10, fontWeight: 800, fill: "#94A3B8", direction: "ltr" }, `${formatDisplay(max, 0)}%`)), wcH("b", null, label), sub && wcH("small", null, sub));
+  };
+  const netAll = Math.max(1e-9, Math.max(0, P.funderNet) + Math.max(0, P.wesExt));
+  const gauges = () => card('مؤشرات المحفظة', 'حصص صافي الربح وتغطية التمويل المطلوب', wcH("div", {
+    className: "wc-db-gauges"
+  }, gauge('حصة التمويل الخارجي من صافي الربح', Math.max(0, P.funderNet) / netAll * 100, 100, '#C9A24A', `${formatDisplay(Math.max(0, P.funderNet) / netAll * 100, 1)}%`, `${M(P.funderNet)}`), gauge('حصة وسام الاتحاد من صافي الربح', Math.max(0, P.wesExt) / netAll * 100, 100, '#2E8B8B', `${formatDisplay(Math.max(0, P.wesExt) / netAll * 100, 1)}%`, `${M(P.wesExt)}`), gauge('تغطية التمويل المطلوب', covPct, 100, covPct >= 99.9 ? '#163A5F' : '#E07A5F', `${formatDisplay(covPct, 1)}%`, `${M(P.inv.covered)} من ${M(P.inv.fTot)}`), gauge('العائد السنوي للتمويل الخارجي', P.roiAnnual, 50, '#2B5583', `${formatDisplay(P.roiAnnual, 1)}%`, `IRR ${formatDisplay(P.irr, 1)}%`)));
   const sec = (num, title, sub) => wcH("div", {
     className: "wc-db-sec"
-  }, wcH("span", null, num), wcH("div", null, wcH("h3", null, title), sub && wcH("p", null, sub)));
-  const card = (title, sub, body, cls = '') => wcH("div", {
-    className: `wc-db-card ${cls}`
-  }, wcH("div", {
-    className: "wc-db-card-h"
-  }, wcH("b", null, title), sub && wcH("small", null, sub)), body);
+  }, wcH("span", null, num), wcH(Icon, {
+    name: SEC_IC(title),
+    className: "wc-db-sec-ic"
+  }), wcH("div", null, wcH("h3", null, title), sub && wcH("p", null, sub)), wcH("i", {
+    className: "wc-db-sec-line"
+  }));
+  const card = (title, sub, body, cls = '') => {
+    const ci = CARD_IC[title] || ['layout-dashboard', 'navy'];
+    return wcH("div", {
+      className: `wc-db-card ${cls}`
+    }, wcH("div", {
+      className: "wc-db-card-h"
+    }, wcH(Icon, {
+      name: ci[0],
+      className: `wc-db-card-ic ${ci[1]}`
+    }), wcH("div", null, wcH("b", null, title), sub && wcH("small", null, sub))), body);
+  };
   const stat = (label, value, sub, cls = '', icon) => wcH("div", {
     className: `wc-db-stat ${cls}`
   }, icon && wcH(Icon, {
     name: icon,
-    className: "w-5 h-5"
+    className: "wc-db-stat-ic"
   }), wcH("span", null, label), wcH("b", null, value), sub && wcH("small", null, sub));
   const maxW = Math.max(...all.map(a => Math.max(a.W, a.Cp)), 1);
   const maxF = Math.max(...all.map(a => Math.max(a.Pr.extFund, a.Pr.funderNet)), 1);
@@ -9126,7 +9364,10 @@ const ExecDashboard2 = ({
     className: "wc-db-hero-top"
   }, wcH("div", null, wcH("span", {
     className: "wc-db-kicker"
-  }, "لوحة القيادة المالية • ", today), wcH("h1", null, "عقدا الطائف والأحساء الموحدان"), wcH("p", null, "إنتاجية الوسام والتكاليف وصافي الربح لفترة الإنتاجية المختارة، وهيكلة رأس المال بالتمويل الخارجي")), wcH("div", {
+  }, wcH(Icon, {
+    name: "calendar-days",
+    className: "kic"
+  }), "لوحة القيادة المالية • ", today), wcH("h1", null, "عقدا الطائف والأحساء الموحدان"), wcH("p", null, "إنتاجية الوسام والتكاليف وصافي الربح لفترة الإنتاجية المختارة، وهيكلة رأس المال بالتمويل الخارجي")), wcH("div", {
     className: "wc-db-period"
   }, wcH("small", null, "فترة الإنتاجية"), wcH("div", null, WC_PERIODS.map(k => wcH("button", {
     key: k,
@@ -9144,9 +9385,18 @@ const ExecDashboard2 = ({
     className: "wc-db-hero-figs"
   }, wcH("div", {
     className: "hl"
-  }, wcH("small", null, "إنتاجية الوسام"), wcH("b", null, M(X.W)), wcH("span", null, "مليون ريال")), wcH("div", null, wcH("small", null, "إجمالي التكاليف"), wcH("b", null, M(X.Cp)), wcH("span", null, "مليون ريال")), wcH("div", {
+  }, wcH(Icon, {
+    name: "building-2",
+    className: "fic"
+  }), wcH("small", null, "إنتاجية الوسام"), wcH("b", null, M(X.W)), wcH("span", null, "ريال سعودي")), wcH("div", null, wcH(Icon, {
+    name: "receipt",
+    className: "fic"
+  }), wcH("small", null, "إجمالي التكاليف"), wcH("b", null, M(X.Cp)), wcH("span", null, "ريال سعودي")), wcH("div", {
     className: X.NP >= 0 ? 'gold' : 'neg'
-  }, wcH("small", null, "صافي الربح"), wcH("b", null, X.NP < 0 ? '−' : '', M(Math.abs(X.NP))), wcH("span", null, "مليون ريال"))), wcH("div", {
+  }, wcH(Icon, {
+    name: "coins",
+    className: "fic"
+  }), wcH("small", null, "صافي الربح"), wcH("b", null, X.NP < 0 ? '−' : '', M(Math.abs(X.NP))), wcH("span", null, "ريال سعودي"))), wcH("div", {
     className: "wc-db-rings"
   }, wcH(WcRing, {
     value: P.roi,
@@ -9168,7 +9418,7 @@ const ExecDashboard2 = ({
     color: '#7DD3C7'
   })))), sec("١", "الإيرادات والتكاليف والأرباح", `لفترة الإنتاجية ${period} شهر — كما في صفحة الإيرادات والتكاليف والأرباح`), wcH("div", {
     className: "wc-db-grid-a"
-  }, card('من إنتاجية الوسام إلى صافي الربح', 'مليون ريال', wcH("div", null, wf)), card('ملخص هيكل التكاليف', `لفترة الإنتاجية ${period} شهر`, wcH("div", {
+  }, card('من إنتاجية الوسام إلى صافي الربح', 'بالمليون ريال (M)', wcH("div", null, wf)), card('ملخص هيكل التكاليف', `لفترة الإنتاجية ${period} شهر`, wcH("div", {
     className: "wc-db-costs"
   }, wcH("div", {
     className: "wc-db-split"
@@ -9202,16 +9452,16 @@ const ExecDashboard2 = ({
         },
         tooltip: {
           callbacks: {
-            label: c => `${c.label}: ${formatDisplay(c.raw)} (${formatDisplay(X.Cp > 0 ? c.raw / X.Cp * 100 : 0, 1)}%)`
+            label: c => `${c.label}: ${M(c.raw)} (${formatDisplay(X.Cp > 0 ? c.raw / X.Cp * 100 : 0, 1)}%)`
           }
         }
       }
     }
   }), wcH("div", {
     className: "wc-db-costs-total"
-  }, "إجمالي التكاليف ", wcH("b", null, fd(X.Cp)), " ريال • ", pc(X.W > 0 ? X.Cp / X.W * 100 : 0), " من إنتاجية الوسام")))), sec("٢", "هيكلة رأس المال — التمويل الخارجي", `إنتاجية ${P.n} شهر • فترة التحصيل (الفوترة) ${wcMonthsTxt(P.m)} — كما في صفحة هيكلة رأس المال`), wcH("div", {
+  }, "إجمالي التكاليف ", wcH("b", null, M(X.Cp)), " • ", pc(X.W > 0 ? X.Cp / X.W * 100 : 0), " من إنتاجية الوسام")))), sec("٢", "هيكلة رأس المال — التمويل الخارجي", `إنتاجية ${P.n} شهر • فترة التحصيل (الفوترة) ${wcMonthsTxt(P.m)} — كما في صفحة هيكلة رأس المال`), wcH("div", {
     className: "wc-db-stats"
-  }, stat('الإنتاجية المتوقعة', M(P.total), `مليون ريال خلال ${wcMonthsTxt(P.n)}`, 'navy', 'target'), stat('التمويل المطلوب', M(P.extFund), wcH(React.Fragment, null, "الإنتاجية ÷ (100% + ", pc(P.roc, 1), ")"), '', 'landmark'), stat('صافي الربح', M(P.extNet), 'الإنتاجية − مبلغ التمويل', 'gold', 'badge-dollar-sign'), stat('صافي ربح التمويل الخارجي', M(P.funderNet), wcH(React.Fragment, null, "تقسيم الربح ", pc(100 - P.wsPct, 0)), 'f', 'handshake'), stat('معدل العائد على الاستثمار', pc(P.roi), wcH(React.Fragment, null, "معدل العائد السنوي ", pc(P.roiAnnual)), 'teal', 'percent')), wcH("div", {
+  }, stat('الإنتاجية المتوقعة', M(P.total), `خلال ${wcMonthsTxt(P.n)}`, 'navy', 'target'), stat('التمويل المطلوب', M(P.extFund), wcH(React.Fragment, null, "الإنتاجية ÷ (100% + ", pc(P.roc, 1), ")"), '', 'landmark'), stat('صافي الربح', M(P.extNet), 'الإنتاجية − مبلغ التمويل', 'gold', 'badge-dollar-sign'), stat('صافي ربح التمويل الخارجي', M(P.funderNet), wcH(React.Fragment, null, "تقسيم الربح ", pc(100 - P.wsPct, 0)), 'f', 'handshake'), stat('معدل العائد على الاستثمار', pc(P.roi), wcH(React.Fragment, null, "معدل العائد السنوي ", pc(P.roiAnnual)), 'teal', 'percent')), wcH("div", {
     className: "wc-db-grid-b"
   }, card('مسار الإنتاجية المتوقعة', 'كيف تتوزع بين التمويل المطلوب وصافي الربح', sk), card('التمويل مقابل الفوترة (التحصيل)', breakeven ? `يسترد التمويل الخارجي كامل مبلغه بنهاية الشهر ${breakeven}` : 'مع الصافي التراكمي', wcH(WcChart, {
     type: 'bar',
@@ -9258,7 +9508,7 @@ const ExecDashboard2 = ({
         },
         tooltip: {
           callbacks: {
-            label: c => `${c.dataset.label}: ${formatDisplay(c.raw)}`
+            label: c => `${c.dataset.label}: ${M(c.raw)}`
           }
         }
       },
@@ -9288,7 +9538,9 @@ const ExecDashboard2 = ({
         }
       }
     }
-  }))), sec("٣", "محفظة المستثمرين", `حصة كل مستثمر من تمويل إنتاجية ${period} شهر وصافي ربحه وعائده — كما في صفحة هيكلة رأس المال`), wcH("div", {
+  }))), wcH("div", {
+    className: "wc-db-grid-a wc-db-pbi"
+  }, card('شجرة تحليل رأس المال', 'من الإنتاجية المتوقعة إلى التمويل والمستثمرين وصافي الربح • النسبة من الإنتاجية', dtree), card('شلال التوزيعات', `كل ${P.distFreq || 3} أشهر بعد هامش الأمان • رأس المال أولاً ثم الأرباح — مليون ريال`, wfd)), sec("٣", "محفظة المستثمرين", `حصة كل مستثمر من تمويل إنتاجية ${period} شهر وصافي ربحه وعائده — كما في صفحة هيكلة رأس المال`), gauges(), wcH("div", {
     className: "wc-db-grid-a wc-db-inv"
   }, card('العائد لكل مستثمر', `قيمة السهم ${fd(P.inv.shareValue)} ريال • عدد الأسهم الكلية ${P.inv.totalShares} سهم • يُسترد رأس المال أولاً حسب الحصص ثم الأرباح بعد سداد كل رأس المال`, wcH("div", {
     className: "wc-inv-dt-wrap"
@@ -9307,21 +9559,21 @@ const ExecDashboard2 = ({
     }
   }, v.i + 1), wcH("div", null, wcH("b", null, v.name), wcH("small", null, "الحصة ", pc(P.inv.covered > 0 ? v.amount / P.inv.covered * 100 : 0, 1), P.invSplit === 'time' ? ` • النِّمَر ${formatDisplay(v.nimar / 1e6, 1)} م` : ''))), wcH("td", null, wcH("b", {
     className: "amt"
-  }, fd(v.amount)), wcH("small", null, "ريال")), wcH("td", null, wcH("b", {
+  }, M(v.amount))), wcH("td", null, wcH("b", {
     className: "amt"
   }, formatDisplay(v.shares, 0)), wcH("small", null, "من ", P.inv.totalShares, " سهم")), wcH("td", {
     className: "ent"
   }, wcInvEntryTxt(v, P.inv.months)), wcH("td", null, v.capTo ? wcH(React.Fragment, null, wcH("span", {
     className: "pill cap"
-  }, "الشهر ", v.capTo), wcH("small", null, v.capFrom && v.capFrom !== v.capTo ? `يبدأ من الشهر ${v.capFrom} • ` : '', fd(v.amount))) : '—'), wcH("td", null, v.prfTo ? wcH(React.Fragment, null, wcH("span", {
+  }, "الشهر ", v.capTo), wcH("small", null, v.capFrom && v.capFrom !== v.capTo ? `يبدأ من الشهر ${v.capFrom} • ` : '', M(v.amount))) : '—'), wcH("td", null, v.prfTo ? wcH(React.Fragment, null, wcH("span", {
     className: "pill ret"
-  }, "الشهر ", v.prfTo), wcH("small", null, v.prfFrom && v.prfFrom !== v.prfTo ? `يبدأ من الشهر ${v.prfFrom} • ` : '', fd(v.profit))) : '—'), wcH("td", null, wcH("b", {
+  }, "الشهر ", v.prfTo), wcH("small", null, v.prfFrom && v.prfFrom !== v.prfTo ? `يبدأ من الشهر ${v.prfFrom} • ` : '', M(v.profit))) : '—'), wcH("td", null, wcH("b", {
     className: "prf"
-  }, fd(v.profit))), wcH("td", null, wcH("b", null, pc(v.roi, 1))), wcH("td", null, wcH("b", {
+  }, M(v.profit))), wcH("td", null, wcH("b", null, pc(v.roi, 1))), wcH("td", null, wcH("b", {
     className: "yr"
   }, pc(v.annual, 1))), wcH("td", null, wcH("b", {
     className: "irr"
-  }, pc(v.irr, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, wcH("b", null, formatDisplay(P.inv.sharesSum, 0), " / ", P.inv.totalShares)), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, fd(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1))), wcH("td", null, wcH("b", null, pc(P.irr, 1)))))))), card('العائد السنوي لكل مبلغ تمويل', 'من شهر الدفع حتى استرداد رأس المال ثم استلام العائد', wcH("div", {
+  }, pc(v.irr, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي"), wcH("td", null, wcH("b", null, M(P.inv.list.reduce((a, v) => a + v.amount, 0)))), wcH("td", null, wcH("b", null, formatDisplay(P.inv.sharesSum, 0), " / ", P.inv.totalShares)), wcH("td", null, ""), wcH("td", null, P.inv.list.some(v => v.capTo) ? wcH("span", null, "الشهر ", Math.max(...P.inv.list.map(v => v.capTo || 0))) : ''), wcH("td", null, ""), wcH("td", null, wcH("b", null, M(P.inv.list.reduce((a, v) => a + v.profit, 0)))), wcH("td", null, wcH("b", null, pc(P.roi, 1))), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1))), wcH("td", null, wcH("b", null, pc(P.irr, 1)))))))), card('العائد السنوي لكل مبلغ تمويل', 'من شهر الدفع حتى استرداد رأس المال ثم استلام العائد', wcH("div", {
     className: "wc-inv-dt-wrap"
   }, wcH("table", {
     className: "wc-inv-dt"
@@ -9338,17 +9590,38 @@ const ExecDashboard2 = ({
     }
   }, i + 1), wcH("div", null, wcH("b", null, "الدفعة ", i === 0 ? 'الأولى' : i === 1 ? 'الثانية' : i + 1), wcH("small", null, "الشهر ", t.m, " • مقدماً"))), wcH("td", null, wcH("b", {
     className: "amt"
-  }, fd(t.amt))), wcH("td", null, wcH("b", {
+  }, M(t.amt))), wcH("td", null, wcH("b", {
     className: "prf"
-  }, fd(t.prof))), wcH("td", null, wcH("span", {
+  }, M(t.prof))), wcH("td", null, wcH("span", {
     className: "pill cap"
   }, "الشهر ", t.capRec)), wcH("td", null, wcH("span", {
     className: "pill ret"
   }, "الشهر ", t.prfRec)), wcH("td", null, t.held, " شهراً"), wcH("td", null, wcH("b", {
     className: "yr"
-  }, pc(t.annual, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي / المتوسط"), wcH("td", null, wcH("b", null, fd(P.tranches.reduce((a, t) => a + t.amt, 0)))), wcH("td", null, wcH("b", null, fd(P.tranches.reduce((a, t) => a + t.prof, 0)))), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.capRec))) : ''), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.prfRec))) : ''), wcH("td", null, P.tranches.length ? formatDisplay(P.tranches.reduce((a, t) => a + t.held, 0) / P.tranches.length, 1) : ''), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1)))))))), card('توزيع التمويل وصافي الربح', 'مليون ريال لكل مستثمر', wcH(WcChart, {
+  }, pc(t.annual, 1)))))), wcH("tfoot", null, wcH("tr", null, wcH("td", null, "الإجمالي / المتوسط"), wcH("td", null, wcH("b", null, M(P.tranches.reduce((a, t) => a + t.amt, 0)))), wcH("td", null, wcH("b", null, M(P.tranches.reduce((a, t) => a + t.prof, 0)))), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.capRec))) : ''), wcH("td", null, P.tranches.length ? wcH("span", null, "الشهر ", Math.max(...P.tranches.map(t => t.prfRec))) : ''), wcH("td", null, P.tranches.length ? formatDisplay(P.tranches.reduce((a, t) => a + t.held, 0) / P.tranches.length, 1) : ''), wcH("td", null, wcH("b", null, pc(P.roiAnnual, 1)))))))), card('توزيع التمويل وصافي الربح', 'مليون ريال لكل مستثمر', wcH(WcChart, {
     type: 'bar',
-    height: 250,
+    height: 270,
+    plugins: [{
+      id: 'wcBarLabels',
+      afterDatasetsDraw(ch) {
+        const g = ch.ctx;
+        g.save();
+        g.textAlign = 'center';
+        g.textBaseline = 'bottom';
+        g.font = "900 12px 'Noto Sans Arabic', sans-serif";
+        ch.data.datasets.forEach((ds, di) => {
+          const meta = ch.getDatasetMeta(di);
+          if (meta.hidden) return;
+          meta.data.forEach((el, k) => {
+            const v = ds.data[k];
+            if (!(v > 0)) return;
+            g.fillStyle = di === 0 ? '#0E2742' : '#8A6A22';
+            g.fillText(M(v * 1e6), el.x, el.y - 4);
+          });
+        });
+        g.restore();
+      }
+    }],
     data: {
       labels: P.inv.list.map(v => v.name),
       datasets: [{
@@ -9388,6 +9661,11 @@ const ExecDashboard2 = ({
       }]
     },
     options: {
+      layout: {
+        padding: {
+          top: 20
+        }
+      },
       plugins: {
         legend: {
           position: 'bottom',
@@ -9403,7 +9681,7 @@ const ExecDashboard2 = ({
         },
         tooltip: {
           callbacks: {
-            label: c => `${c.dataset.label}: ${M(c.raw * 1e6)} مليون`
+            label: c => `${c.dataset.label}: ${M(c.raw * 1e6)}`
           }
         }
       },
@@ -9445,7 +9723,7 @@ const ExecDashboard2 = ({
     onClick: () => setPeriod(a.pp)
   }, wcH("div", {
     className: "wc-db-pcard-h"
-  }, wcH("b", null, a.pp), wcH("span", null, "شهر"), wcH("em", null, "إنتاجية ", M(a.Pr.total), " مليون")), wcH("div", {
+  }, wcH("b", null, a.pp), wcH("span", null, "شهر"), wcH("em", null, "إنتاجية ", M(a.Pr.total))), wcH("div", {
     className: "wc-db-mini"
   }, wcH("div", null, wcH("i", {
     className: "c",
@@ -9459,7 +9737,7 @@ const ExecDashboard2 = ({
     }
   }), wcH("small", null, "صافي ربح الممول"))), wcH("div", {
     className: "wc-db-pcard-big"
-  }, wcH("small", null, "صافي ربح الممول"), wcH("b", null, fd(a.Pr.funderNet)), wcH("span", null, "ريال")), wcH("div", {
+  }, wcH("small", null, "صافي ربح الممول"), wcH("b", null, M(a.Pr.funderNet))), wcH("div", {
     className: "wc-db-pcard-rois"
   }, wcH("div", null, wcH("small", null, "معدل العائد على الاستثمار"), wcH("b", null, pc(a.Pr.roi, 1)), wcH("em", null, "خلال فترة الإنتاجية")), wcH("div", {
     className: "yr"
@@ -9506,7 +9784,7 @@ const ExecDashboard2 = ({
   }, c)))), wcH("tbody", null, SCEN.map(([l, Q, c], i) => wcH("tr", {
     key: i,
     className: i === 0 ? 'base' : c
-  }, wcH("td", null, wcH("b", null, l)), wcH("td", null, fd(Q.funderNet)), wcH("td", {
+  }, wcH("td", null, wcH("b", null, l)), wcH("td", null, M(Q.funderNet)), wcH("td", {
     className: Q.funderNet < P.funderNet - 0.5 ? 'neg' : ''
   }, i === 0 ? '—' : Math.abs(Q.funderNet - P.funderNet) < 0.5 ? 'بدون تغيير' : wcH("bdi", null, formatDisplay((Q.funderNet - P.funderNet) / Math.max(1, P.funderNet) * 100, 1), "%")), wcH("td", null, pc(Q.roi, 1)), wcH("td", {
     className: Q.roiAnnual < P.roiAnnual - 0.05 ? 'neg' : ''
@@ -9514,9 +9792,9 @@ const ExecDashboard2 = ({
     className: Q.irr < P.irr - 0.05 ? 'neg' : ''
   }, wcH("b", null, pc(Q.irr, 1))), wcH("td", null, "الشهر ", lastCap(Q)), wcH("td", null, "الشهر ", lastPrf(Q)))))))), wcH("div", {
     className: "wc-print-foot"
-  }, wcH("span", null, "شركة وسام الاتحاد • النموذج المالي للعقد الموحد (الطائف والأحساء)"), wcH("span", null, "الأرقام بالريال السعودي ما لم يُذكر خلاف ذلك • ", today)), wcH("div", {
+  }, wcH("span", null, "شركة وسام الاتحاد • النموذج المالي للعقد الموحد (الطائف والأحساء)"), wcH("span", null, "المبالغ بالمليون ريال (M) • ", today)), wcH("div", {
     className: "wc-db-foot"
-  }, "الأرقام بالمليون ريال • المصدر: صفحتا الإيرادات والتكاليف والأرباح وهيكلة رأس المال"));
+  }, "المبالغ بالمليون ريال (M) • المصدر: صفحتا الإيرادات والتكاليف والأرباح وهيكلة رأس المال"));
 };
 
 // ===== الداشبورد المالي التنفيذي (للإدارة العليا) =====
@@ -13986,7 +14264,7 @@ const App = () => {
     iconName
   }) => /*#__PURE__*/React.createElement("button", {
     onClick: () => goPage(id),
-    className: `w-full flex items-center gap-4 px-5 py-4 rounded-2xl transition-all duration-300 ${currentPage === id ? 'bg-[#163A5F] text-white shadow-xl shadow-[#163A5F]/20 transform translate-x-[-4px]' : 'text-slate-500 hover:bg-[#E6EDF5] hover:text-[#163A5F]'}`
+    className: `wc-sk-item w-full flex items-center gap-4 px-5 py-4 rounded-2xl ${currentPage === id ? 'on' : ''}`
   }, /*#__PURE__*/React.createElement(Icon, {
     name: iconName,
     className: "w-5 h-5"
@@ -14004,9 +14282,9 @@ const App = () => {
     className: "flex h-screen w-full bg-[#fdfdfd] overflow-hidden text-right font-sans",
     dir: "rtl"
   }, /*#__PURE__*/React.createElement("aside", {
-    className: `bg-white border-l shadow-2xl sidebar-transition shrink-0 overflow-hidden z-50 flex flex-col ${isSidebarOpen ? 'w-72' : 'w-0'}`
+    className: `wc-skeu sidebar-transition shrink-0 overflow-hidden z-50 flex flex-col ${isSidebarOpen ? 'w-72' : 'w-0'}`
   }, /*#__PURE__*/React.createElement("div", {
-    className: "p-8 border-b bg-[#E6EDF5]/30 text-center font-sans"
+    className: "wc-sk-logo text-center font-sans"
   }, /*#__PURE__*/React.createElement(Logo, null)), wcH("div", {
     className: "wc-contract-switch"
   }, wcH("div", {
@@ -14017,8 +14295,10 @@ const App = () => {
   }), " العقد"), wcH("div", {
     className: "wc-contract-fixed"
   }, "الطائف والأحساء معاً")), /*#__PURE__*/React.createElement("nav", {
-    className: "flex-1 p-4 space-y-2 overflow-y-auto font-black font-sans text-right"
-  }, /*#__PURE__*/React.createElement(SidebarItem, {
+    className: "wc-sk-nav flex-1 space-y-2 overflow-y-auto font-black font-sans text-right"
+  }, wcH("span", {
+    className: "wc-sk-plate"
+  }, "القائمة"), /*#__PURE__*/React.createElement(SidebarItem, {
     id: "dashboard",
     label: "الداشبورد المالي",
     iconName: "layout-dashboard"
